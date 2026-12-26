@@ -9,10 +9,15 @@ import { textos } from "@/data/textos";
 
 export default function Piedras() {
   return (
-    <section id="piedras" className="grano relative scroll-mt-14 overflow-hidden bg-arena text-tinta md:scroll-mt-16">
-      {/* Banner de video: la misma colección de piedras y musgo que Diego usa,
-          de fondo, como entrada cinematográfica al capítulo. */}
-      <div className="relative overflow-hidden">
+    <section id="piedras" className="grano relative scroll-mt-14 text-crema md:scroll-mt-16">
+      {/* Fondo de video (musgo + piedras), "pegado" (sticky) a la pantalla
+          durante TODO el capítulo — encabezado, catálogo y guía de piedras —
+          recién se despega al llegar al final. Mismo truco que el fondo
+          animado de Terapias: position:sticky + el -mt-[100vh] del wrapper
+          de abajo cancela el espacio que reserva el sticky, para que el
+          contenido arranque pegado arriba en vez de dejar un hueco.
+          La sección NO puede tener overflow-hidden: rompe el sticky. */}
+      <div aria-hidden className="pointer-events-none sticky top-0 -z-10 h-screen w-full">
         <video
           autoPlay
           muted
@@ -24,14 +29,14 @@ export default function Piedras() {
         >
           <source src="/videos/piedras-musgo.mp4" type="video/mp4" />
         </video>
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-tinta via-tinta/55 to-tinta/25" />
-        {/* Fusión con el resto de la página: el video no corta de golpe ni arriba ni abajo,
-            se disuelve en el color que viene antes (tinta, el hilo entre capítulos) y en el
-            que sigue (arena, el resto de esta sección). */}
-        <div aria-hidden className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-tinta to-transparent md:h-28" />
-        <div aria-hidden className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-arena md:h-28" />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-tinta/75 via-tinta/80 to-tinta/90" />
+      </div>
 
-        <div className="relative mx-auto max-w-6xl px-4 py-14 text-crema md:px-6 md:py-24">
+      <div className="relative z-10 -mt-[100vh]">
+        {/* Fundido con el hilo que viene del capítulo anterior */}
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-tinta to-transparent md:h-28" />
+
+        <div className="relative mx-auto max-w-6xl px-4 py-14 md:px-6 md:py-24">
           <div className="flex flex-col-reverse gap-8 md:flex-row md:items-end md:justify-between">
             <EncabezadoCapitulo
               numero="03"
@@ -54,33 +59,8 @@ export default function Piedras() {
             />
           </div>
         </div>
-      </div>
 
-      {/* Catálogo, envuelto entre dos videos — el musgo/flor al empezar, la
-          esfera de mariposas al terminar la grilla — así el capítulo no "corta
-          de la nada": entra y sale de la misma atmósfera. Todo a todo el ancho,
-          sin tarjeta ni bordes redondeados, fundido en tinta de punta a punta.
-          Los dos videos de entrada (banner + catálogo) quedan pegados, sin
-          nada en el medio: el fundido de uno termina justo donde empieza
-          el del otro, así se leen como una sola secuencia continua. */}
-      <div className="relative bg-tinta">
-        <div className="relative h-[300px] w-full overflow-hidden md:h-[400px]">
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            poster="/videos/catalogo-musgo-flor-poster.jpg"
-            className="absolute inset-0 h-full w-full object-cover"
-          >
-            <source src="/videos/catalogo-musgo-flor.mp4" type="video/mp4" />
-          </video>
-          <div aria-hidden className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-arena to-transparent md:h-28" />
-          <div aria-hidden className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-b from-transparent to-tinta md:h-32" />
-        </div>
-
-        <div className="pt-10 md:pt-14">
+        <div className="pt-6 md:pt-10">
           <div className="relative mx-auto max-w-6xl px-4 md:px-6">
             {/* Catálogo */}
             <div className="mb-6 flex flex-col gap-1 md:flex-row md:items-end md:justify-between">
@@ -91,25 +71,7 @@ export default function Piedras() {
           </div>
         </div>
 
-        {/* La esfera cierra el catálogo — mismo tratamiento, fundida en tinta
-            de los dos lados, sin corte hacia la colección de Diego. */}
-        <div className="relative mt-16 h-[280px] w-full overflow-hidden md:mt-20 md:h-[380px]">
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            poster="/videos/coleccion-esfera-poster.jpg"
-            className="absolute inset-0 h-full w-full object-cover"
-          >
-            <source src="/videos/coleccion-esfera.mp4" type="video/mp4" />
-          </video>
-          <div aria-hidden className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-tinta to-transparent md:h-28" />
-          <div aria-hidden className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-tinta md:h-28" />
-        </div>
-
-        <div className="pb-20 pt-4 md:pb-28 md:pt-6">
+        <div className="pb-20 pt-16 md:pb-28 md:pt-20">
           <div className="relative mx-auto max-w-6xl px-4 md:px-6">
             {/* Guía educativa: la colección real de Diego, piedra por piedra */}
             <div>
