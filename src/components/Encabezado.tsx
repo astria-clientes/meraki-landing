@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 
 const enlaces = [
   { href: "/peluqueria", texto: "Peluquería" },
@@ -13,19 +14,41 @@ const enlaces = [
 
 export default function Encabezado() {
   const pathname = usePathname();
+  const [achicado, setAchicado] = useState(false);
+
+  useEffect(() => {
+    const alScrollear = () => setAchicado(window.scrollY > 24);
+    alScrollear();
+    window.addEventListener("scroll", alScrollear, { passive: true });
+    return () => window.removeEventListener("scroll", alScrollear);
+  }, []);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-tinta/10 bg-crema/85 backdrop-blur-md">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 md:h-16 md:px-6">
+    <header
+      className={`sticky top-0 z-40 border-b border-tinta/10 bg-crema/85 backdrop-blur-md transition-shadow ${
+        achicado ? "shadow-sm shadow-tinta/5" : ""
+      }`}
+    >
+      <div
+        className={`mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 transition-[height] duration-300 md:px-6 ${
+          achicado ? "h-11 md:h-12" : "h-14 md:h-16"
+        }`}
+      >
         <Link
           href="/"
-          className="flex items-center gap-2.5 font-display text-2xl tracking-tight text-tinta"
+          className="flex items-center gap-2.5 font-display tracking-tight text-tinta transition-[font-size] duration-300"
           aria-label="Meraki, ir al inicio"
         >
-          <span className="relative h-8 w-8 shrink-0 md:h-9 md:w-9">
+          <span
+            className={`relative shrink-0 transition-[width,height] duration-300 ${
+              achicado ? "h-6 w-6 md:h-7 md:w-7" : "h-8 w-8 md:h-9 md:w-9"
+            }`}
+          >
             <Image src="/logos/estrella.png" alt="" fill sizes="36px" className="object-contain" />
           </span>
-          Meraki<span className="text-cobre">.</span>
+          <span className={`transition-[font-size] duration-300 ${achicado ? "text-lg" : "text-2xl"}`}>
+            Meraki<span className="text-cobre">.</span>
+          </span>
         </Link>
         <nav aria-label="Secciones" className="hidden items-center gap-7 text-sm font-medium text-tinta/75 md:flex">
           {enlaces.map((e) => {
