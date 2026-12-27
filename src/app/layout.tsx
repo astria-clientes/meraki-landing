@@ -3,7 +3,6 @@ import { Fraunces, Public_Sans } from "next/font/google";
 import Encabezado from "@/components/Encabezado";
 import Footer from "@/components/Footer";
 import { TransicionHojaProvider } from "@/components/TransicionHoja";
-import WhatsAppFlotante from "@/components/WhatsAppFlotante";
 import "./globals.css";
 
 // Fraunces: serif cálida con eje "soft" — encaja con la madera del local.
@@ -46,7 +45,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Encabezado />
           {children}
           <Footer />
-          <WhatsAppFlotante />
         </TransicionHojaProvider>
       </body>
     </html>
