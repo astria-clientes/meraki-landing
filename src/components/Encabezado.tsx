@@ -23,6 +23,10 @@ export default function Encabezado() {
     return () => window.removeEventListener("scroll", alScrollear);
   }, []);
 
+  // En el inicio no hay navbar: el Hero ya tiene su propio logo y los
+  // links a los 3 capítulos. Aparece recién al entrar a un capítulo.
+  if (pathname === "/") return null;
+
   return (
     <header
       className={`sticky top-0 z-40 border-b border-tinta/10 bg-crema/85 backdrop-blur-md transition-shadow ${
