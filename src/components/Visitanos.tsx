@@ -1,5 +1,5 @@
 import { contacto } from "@/config/contacto";
-import { linkMapa, linkMapaEmbebido } from "@/lib/whatsapp";
+import { linkMapa } from "@/lib/whatsapp";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { Foto } from "./Medios";
 import { IconoInstagram, IconoMail, IconoReloj, IconoUbicacion } from "./Iconos";
@@ -68,25 +68,6 @@ export default function Visitanos() {
               ))}
             </ul>
           </div>
-        </div>
-
-        {/* Mapa embebido con la ubicación exacta — para ver dónde queda sin salir del sitio */}
-        <div className="relative mt-6 overflow-hidden rounded-3xl border border-tinta-borde">
-          <iframe
-            title="Ubicación de Meraki en el mapa"
-            src={linkMapaEmbebido()}
-            className="h-72 w-full border-0 grayscale-[30%] md:h-96"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-          <a
-            href={linkMapa()}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="absolute bottom-4 left-1/2 inline-flex -translate-x-1/2 items-center gap-2 rounded-full bg-cobre px-5 py-2.5 text-sm font-semibold text-crema shadow-lg shadow-tinta/40 transition-colors hover:bg-cobre-claro"
-          >
-            <IconoUbicacion className="h-4 w-4" /> Cómo llegar al local
-          </a>
         </div>
 
         {(email || instagram) && (
