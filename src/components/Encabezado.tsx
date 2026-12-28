@@ -25,7 +25,8 @@ export default function Encabezado() {
 
   // En el inicio no hay navbar: el Hero ya tiene su propio logo y los
   // links a los 3 capítulos. Aparece recién al entrar a un capítulo.
-  if (pathname === "/") return null;
+  // Tampoco en /admin: ese panel tiene su propia barra de navegación.
+  if (pathname === "/" || pathname.startsWith("/admin")) return null;
 
   return (
     <header
