@@ -5,8 +5,8 @@ import { textos } from "@/data/textos";
 import Aparecer from "./Aparecer";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { EncabezadoCapitulo } from "./Capitulo";
-import GaleriaTerapias from "./GaleriaTerapias";
 import { Logo } from "./Medios";
+import PilaFotos from "./PilaFotos";
 import RelatoTerapia from "./RelatoTerapia";
 
 /** El ojo, animado (parpadea y se le ilumina la pupila), con las ondas de la
@@ -184,11 +184,10 @@ export default function Terapias() {
           ))}
         </div>
 
-        {/* Fotos y videos reales de sesiones y ambiente — con forma de arco,
-            en un carrusel: se desliza con el dedo en celular, y entran las
-            4 juntas en fila en desktop (ver GaleriaTerapias.tsx). */}
+        {/* Fotos y videos reales de sesiones y ambiente, en una pila que se
+            arrastra como una mano de cartas (ver PilaFotos.tsx). */}
         <div className="mt-16 md:mt-24">
-          <GaleriaTerapias items={fotosTerapias} />
+          <PilaFotos items={fotosTerapias} />
         </div>
 
         <div className="mt-16 flex flex-col items-start gap-6 md:mt-24 md:flex-row md:items-center md:justify-between">
