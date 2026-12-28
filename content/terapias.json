@@ -16,8 +16,9 @@
       "video": "/videos/velas-cristales.mp4"
     },
     {
-      "src": null,
-      "alt": "Diapasón sobre un cuarzo, detalle de una sesión"
+      "src": "/videos/diapason-cuarzo-poster.jpg",
+      "alt": "Diapasón sobre un cuarzo, detalle de una sesión",
+      "video": "/videos/diapason-cuarzo.mp4"
     }
   ],
   "terapias": [
