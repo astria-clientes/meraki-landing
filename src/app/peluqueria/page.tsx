@@ -13,7 +13,7 @@ export default function PeluqueriaPage() {
       <Peluqueria />
       <NavegacionCapitulos
         anterior={{ href: "/", nombre: "Inicio" }}
-        siguiente={{ href: "/terapias", numero: "02", nombre: "La pausa" }}
+        siguiente={{ href: "/terapias", nombre: "Terapias" }}
       />
     </main>
   );

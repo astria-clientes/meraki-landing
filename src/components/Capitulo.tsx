@@ -28,9 +28,8 @@ export function Enhebrado({
   );
 }
 
-/** Encabezado de capítulo: número, nombre del capítulo y título. */
+/** Encabezado de capítulo: nombre del capítulo y título. */
 export function EncabezadoCapitulo({
-  numero,
   capitulo,
   titulo,
   bajada,
@@ -39,8 +38,7 @@ export function EncabezadoCapitulo({
   tonoTitulo = "",
   children,
 }: {
-  numero: string;
-  capitulo?: string;
+  capitulo: string;
   titulo: React.ReactNode;
   bajada?: React.ReactNode;
   /** Ancho máximo de la bajada — más angosto para una frase corta, más ancho para varios párrafos. */
@@ -53,13 +51,7 @@ export function EncabezadoCapitulo({
     <header className="relative">
       <div className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.28em]">
         <span className="h-2.5 w-2.5 rounded-full ring-1 ring-cobre ring-offset-2 ring-offset-transparent" style={{ background: cuenta }} />
-        <span className="text-cobre-claro">Capítulo {numero}</span>
-        {capitulo && (
-          <>
-            <span className="h-px w-8 bg-cobre/60" />
-            <span className="opacity-70">{capitulo}</span>
-          </>
-        )}
+        <span className="text-cobre-claro">{capitulo}</span>
       </div>
       <h2 className={`mt-5 font-display text-[2.6rem] leading-[1.02] tracking-tight sm:text-6xl md:text-7xl ${tonoTitulo}`}>
         {titulo}

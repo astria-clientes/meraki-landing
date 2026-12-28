@@ -39,7 +39,7 @@ export default function Peluqueria() {
             En PC se mantiene como antes, sin ese alto forzado. */}
         <div className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center md:min-h-0">
           <EncabezadoCapitulo
-            numero="01"
+            capitulo="El oficio"
             cuenta="#221912"
             titulo={
               <>

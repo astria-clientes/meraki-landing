@@ -11,7 +11,7 @@ export default function VisitanosPage() {
   return (
     <main>
       <Visitanos />
-      <NavegacionCapitulos anterior={{ href: "/piedras", numero: "03", nombre: "La piedra" }} />
+      <NavegacionCapitulos anterior={{ href: "/piedras", nombre: "Piedras & bijou" }} />
     </main>
   );
 }

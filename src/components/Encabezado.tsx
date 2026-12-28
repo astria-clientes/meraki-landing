@@ -5,13 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
-const enlaces = [
-  { href: "/peluqueria", texto: "Peluquería" },
-  { href: "/terapias", texto: "Terapias" },
-  { href: "/piedras", texto: "Piedras & bijou" },
-  { href: "/visitanos", texto: "Visitanos" },
-];
-
 export default function Encabezado() {
   const pathname = usePathname();
   const [achicado, setAchicado] = useState(false);
@@ -35,7 +28,7 @@ export default function Encabezado() {
       }`}
     >
       <div
-        className={`mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 transition-[height] duration-300 md:px-6 ${
+        className={`mx-auto flex max-w-6xl items-center px-4 transition-[height] duration-300 md:px-6 ${
           achicado ? "h-11 md:h-12" : "h-14 md:h-16"
         }`}
       >
@@ -55,21 +48,6 @@ export default function Encabezado() {
             Meraki<span className="text-cobre">.</span>
           </span>
         </Link>
-        <nav aria-label="Secciones" className="hidden items-center gap-7 text-sm font-medium text-tinta/75 md:flex">
-          {enlaces.map((e) => {
-            const activo = pathname === e.href;
-            return (
-              <Link
-                key={e.href}
-                href={e.href}
-                aria-current={activo ? "page" : undefined}
-                className={`transition-colors hover:text-cobre ${activo ? "font-semibold text-cobre-oscuro" : ""}`}
-              >
-                {e.texto}
-              </Link>
-            );
-          })}
-        </nav>
       </div>
     </header>
   );

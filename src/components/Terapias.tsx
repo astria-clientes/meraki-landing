@@ -89,7 +89,7 @@ export default function Terapias() {
         <div className="relative mx-auto max-w-6xl px-4 pb-20 pt-6 md:px-6 md:pb-28">
           <div className="grid gap-10 md:grid-cols-[1.4fr_1fr] md:items-center">
           <EncabezadoCapitulo
-            numero="02"
+            capitulo="La pausa"
             cuenta="#C9A227"
             tonoTitulo="italic font-light"
             titulo={

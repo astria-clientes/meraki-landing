@@ -12,8 +12,8 @@ export default function TerapiasPage() {
     <main>
       <Terapias />
       <NavegacionCapitulos
-        anterior={{ href: "/peluqueria", numero: "01", nombre: "El oficio" }}
-        siguiente={{ href: "/piedras", numero: "03", nombre: "La piedra" }}
+        anterior={{ href: "/peluqueria", nombre: "Peluquería" }}
+        siguiente={{ href: "/piedras", nombre: "Piedras & bijou" }}
       />
     </main>
   );

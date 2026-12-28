@@ -13,7 +13,7 @@ export default function PiedrasPage() {
     <main>
       <Piedras />
       <NavegacionCapitulos
-        anterior={{ href: "/terapias", numero: "02", nombre: "La pausa" }}
+        anterior={{ href: "/terapias", nombre: "Terapias" }}
         siguiente={{ href: "/visitanos", nombre: "Visitanos" }}
       />
     </main>

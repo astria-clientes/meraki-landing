@@ -36,7 +36,6 @@ export default function Piedras() {
 
         <div className="relative mx-auto max-w-6xl px-4 py-14 md:px-6 md:py-24">
           <EncabezadoCapitulo
-            numero="03"
             capitulo="La piedra"
             cuenta="#E0A77C"
             titulo={
