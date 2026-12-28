@@ -7,7 +7,6 @@ import { textos } from "@/data/textos";
 import Aparecer from "./Aparecer";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { IconoFlecha } from "./Iconos";
-import { Foto } from "./Medios";
 import { useNavegacionHoja } from "./TransicionHoja";
 
 /* Geometría sagrada, la misma que cuelga en las fotos reales del local
@@ -183,14 +182,9 @@ export default function Hero() {
                   <c.Geometria className="pointer-events-none absolute -left-6 top-1/2 h-32 w-32 -translate-y-1/2 opacity-[0.07] transition-all duration-500 ease-out group-hover:opacity-[0.14] sm:h-48 sm:w-48 md:-left-3 md:h-28 md:w-28" />
 
                   {c.icono ? (
-                    <Foto
-                      src={c.icono}
-                      alt=""
-                      className="relative h-16 w-16 shrink-0 rounded-2xl transition-transform duration-500 ease-out group-hover:-translate-y-1 sm:h-24 sm:w-24 md:h-20 md:w-20"
-                      sizes="96px"
-                      viva={false}
-                      degradado={false}
-                    />
+                    <span className="relative h-14 w-14 shrink-0 transition-transform duration-500 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20 md:h-16 md:w-16">
+                      <Image src={c.icono} alt="" fill sizes="80px" className="object-contain" />
+                    </span>
                   ) : (
                     <span
                       className={`relative shrink-0 select-none font-display text-4xl italic leading-none transition-transform duration-500 ease-out group-hover:-translate-y-1 sm:text-7xl md:text-6xl ${c.numeral}`}
