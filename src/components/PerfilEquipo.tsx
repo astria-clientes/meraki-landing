@@ -16,7 +16,7 @@ import { contacto } from "@/config/contacto";
 import type { Profesional } from "@/data/peluqueria";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { IconoCerrar, IconoFlecha, IconoMas, IconoTijera } from "./Iconos";
-import { Foto } from "./Medios";
+import RotacionMedios from "./RotacionMedios";
 
 function Frente({ p, onClick }: { p: Profesional; onClick: () => void }) {
   return (
@@ -27,15 +27,12 @@ function Frente({ p, onClick }: { p: Profesional; onClick: () => void }) {
       aria-label={`Ver todo lo que hace ${p.nombre}`}
       className="group relative block aspect-[0.72] w-full overflow-hidden rounded-[22px] text-left"
     >
-      <Foto
-        src={p.foto}
-        alt={`Puesto de trabajo de ${p.nombre}`}
-        ayuda="Foto pendiente · /public/fotos/equipo"
+      <RotacionMedios
+        items={p.medios}
+        alt={`${p.especialidad} · ${p.nombre}`}
         className="h-full w-full"
         sizes="(min-width: 768px) 25vw, 45vw"
         posicion="center 15%"
-        viva={false}
-        degradado={false}
       />
       <div
         aria-hidden
@@ -175,13 +172,12 @@ export default function PerfilEquipo({ p }: { p: Profesional }) {
                     aria-label={`Ver la información de ${p.nombre}`}
                     className="relative block aspect-[4/5] w-full text-left"
                   >
-                    <Foto
-                      src={p.foto}
-                      alt={`Puesto de trabajo de ${p.nombre}`}
+                    <RotacionMedios
+                      items={p.medios}
+                      alt={`${p.especialidad} · ${p.nombre}`}
                       className="h-full w-full"
                       sizes="100vw"
                       posicion="center 15%"
-                      viva={false}
                     />
                     <div
                       aria-hidden
@@ -204,13 +200,12 @@ export default function PerfilEquipo({ p }: { p: Profesional }) {
                   juntos — la descripción entra entera sin scrollear. */}
               <div className="hidden md:flex md:w-full">
                 <div className="relative w-[38%] shrink-0">
-                  <Foto
-                    src={p.foto}
-                    alt={`Puesto de trabajo de ${p.nombre}`}
+                  <RotacionMedios
+                    items={p.medios}
+                    alt={`${p.especialidad} · ${p.nombre}`}
                     className="h-full w-full"
                     sizes="360px"
                     posicion="center 15%"
-                    viva={false}
                   />
                 </div>
                 <div className="sin-scrollbar w-[62%] overflow-y-auto p-8">

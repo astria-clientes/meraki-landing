@@ -11,7 +11,10 @@
         "Por fuera del espacio, y como parte de ese mismo camino de 15 años, está el aprendizaje de la sabiduría ancestral con plantas medicinales vinculadas al chamanismo."
       ],
       "servicios": ["Corte masculino", "Degradé / fade", "Perfilado y arreglo de barba"],
-      "foto": "/fotos/equipo/estacion-diego.jpg",
+      "medios": [
+        { "src": "/videos/tijeras-cuero-poster.jpg", "video": "/videos/tijeras-cuero.mp4" },
+        { "src": "/videos/geometria-sagrada-poster.jpg", "video": "/videos/geometria-sagrada.mp4" }
+      ],
       "mensaje": "barberia"
     },
     {
@@ -25,14 +28,17 @@
         "Brillo, suavidad y cuidado, en un ambiente cómodo y agradable."
       ],
       "servicios": ["Corte unisex", "Keratina alisadora", "Alisado permanente", "Botox capilar", "Hidrataciones y tratamientos capilares"],
-      "foto": "/fotos/equipo/estacion-ayelen.jpg",
+      "medios": [
+        { "src": "/videos/peine-cabello-poster.jpg", "video": "/videos/peine-cabello.mp4" },
+        { "src": "/videos/frascos-productos-poster.jpg", "video": "/videos/frascos-productos.mp4" }
+      ],
       "mensaje": "peluqueria"
     }
   ],
   "videos": [
     { "src": null, "poster": "/fotos/local/salon-general.jpg", "titulo": "El local", "formato": "vertical" },
-    { "src": "/videos/tijeras-cuero.mp4", "poster": "/videos/tijeras-cuero-poster.jpg", "titulo": "Barbería en acción", "formato": "vertical" },
-    { "src": "/videos/peine-cabello.mp4", "poster": "/videos/peine-cabello-poster.jpg", "titulo": "Tratamiento capilar", "formato": "vertical" },
-    { "src": "/videos/frascos-productos.mp4", "poster": "/videos/frascos-productos-poster.jpg", "titulo": "Los productos que usamos", "formato": "vertical" }
+    { "src": null, "poster": "/fotos/equipo/estacion-diego.jpg", "titulo": "Barbería en acción", "formato": "vertical" },
+    { "src": null, "poster": "/fotos/equipo/estacion-ayelen.jpg", "titulo": "Tratamiento capilar", "formato": "vertical" },
+    { "src": null, "poster": "/fotos/local/vitrina-productos.jpg", "titulo": "Los productos que usamos", "formato": "vertical" }
   ]
 }

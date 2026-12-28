@@ -12,6 +12,8 @@
  * ========================================================================== */
 import peluqueriaJson from "../../content/peluqueria.json";
 
+export type MedioPerfil = { src: string | null; video?: string | null };
+
 export type Profesional = {
   nombre: string;
   especialidad: string;
@@ -21,7 +23,8 @@ export type Profesional = {
   /** Historia más larga, en párrafos — se muestra plegada bajo "Conocé la historia completa". */
   relato?: string[];
   servicios: string[];
-  foto: string | null;
+  /** Fotos o videos cortos que van rotando en la ficha (ninguno muestra la cara de la persona). */
+  medios: MedioPerfil[];
   /** Qué mensaje de /config/contacto.ts usa su botón de WhatsApp. */
   mensaje: "barberia" | "peluqueria";
 };
