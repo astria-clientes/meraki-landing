@@ -2,11 +2,13 @@
   "fotosTerapias": [
     {
       "src": "/fotos/terapias/armonizacion-cuencos.jpg",
-      "alt": "Cuencos, gong y diapasones para armonización sonora"
+      "alt": "Cuencos, gong y diapasones para armonización sonora",
+      "video": "/videos/cuencos-armonicos.mp4"
     },
     {
       "src": "/fotos/terapias/reiki.jpg",
-      "alt": "Sesión de Reiki"
+      "alt": "Sesión de Reiki",
+      "video": "/videos/reiki-manos.mp4"
     },
     {
       "src": "/fotos/local/salon-general.jpg",

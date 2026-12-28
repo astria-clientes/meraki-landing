@@ -6,7 +6,12 @@
  * ========================================================================== */
 import terapiasJson from "../../content/terapias.json";
 
-export type Foto = { src: string | null; alt: string };
+export type Foto = {
+  src: string | null;
+  alt: string;
+  /** Clip corto en loop (ambiental) en vez de foto fija — generado con IA a partir de la foto real. */
+  video?: string | null;
+};
 
 export type Terapia = {
   id: string;

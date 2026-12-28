@@ -36,6 +36,7 @@ function Pendiente({
 
 export function Foto({
   src,
+  video,
   alt,
   className = "",
   sizes = "(min-width: 768px) 33vw, 50vw",
@@ -45,6 +46,8 @@ export function Foto({
   degradado = true,
 }: {
   src: string | null | undefined;
+  /** Clip corto en loop (ambiental, sin controles) en vez de una foto fija — reemplaza a src cuando está. */
+  video?: string | null;
   alt: string;
   className?: string;
   sizes?: string;
@@ -58,7 +61,28 @@ export function Foto({
 }) {
   return (
     <div className={`group relative overflow-hidden ${className}`}>
-      {src ? (
+      {video ? (
+        <>
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            poster={src ?? undefined}
+            className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
+            style={posicion ? { objectPosition: posicion } : undefined}
+          >
+            <source src={video} type="video/mp4" />
+          </video>
+          {degradado && (
+            <div
+              aria-hidden
+              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-tinta/25 via-transparent to-transparent"
+            />
+          )}
+          <div aria-hidden className="pointer-events-none absolute inset-0 shadow-[inset_0_0_0_1px_rgba(0,0,0,.08)]" />
+        </>
+      ) : src ? (
         <>
           {/* El zoom lento (Ken Burns) vive en la foto; el zoom extra al pasar
               el mouse vive en este wrapper — en elementos distintos para que

@@ -7,30 +7,47 @@ import BotonWhatsApp from "./BotonWhatsApp";
 import { EncabezadoCapitulo } from "./Capitulo";
 import { Foto, Logo } from "./Medios";
 import RelatoTerapia from "./RelatoTerapia";
-import { ShaderBackground } from "./ShaderBackground";
 
 /** El ojo, animado (parpadea y se le ilumina la pupila), con las ondas de la
- *  armonización sonora expandiéndose a su alrededor. */
+ *  armonización sonora expandiéndose a su alrededor y, detrás, un mandala de
+ *  geometría sagrada girando lentísimo — llena el espacio vacío al lado del
+ *  encabezado en desktop, sin competir con el ojo (opacidad baja + fade en
+ *  los bordes vía mask-image, para que no se note el límite del video). */
 function Ondas() {
   return (
-    <div aria-hidden className="relative mx-auto h-40 w-40 md:h-52 md:w-52">
-      {[0, 1.5, 3].map((d) => (
-        <span
-          key={d}
-          className="absolute inset-0 animate-ondas rounded-full border border-dorado/50"
-          style={{ animationDelay: `${d}s` }}
-        />
-      ))}
-      <span className="absolute inset-[18%] overflow-hidden rounded-full bg-tinta-suave shadow-[0_0_30px_-4px_rgba(201,162,39,.6)]">
-        <video
-          src="/videos/ojo-animado.mp4"
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="h-full w-full object-cover"
-        />
-      </span>
+    <div className="relative mx-auto flex h-40 w-40 items-center justify-center md:h-[22rem] md:w-[22rem]">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 hidden overflow-hidden rounded-full opacity-[0.22] md:block"
+        style={{
+          WebkitMaskImage: "radial-gradient(circle, black 38%, transparent 70%)",
+          maskImage: "radial-gradient(circle, black 38%, transparent 70%)",
+        }}
+      >
+        <video autoPlay muted loop playsInline className="h-full w-full object-cover">
+          <source src="/videos/mandala-sagrado.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <div aria-hidden className="relative h-40 w-40 md:h-52 md:w-52">
+        {[0, 1.5, 3].map((d) => (
+          <span
+            key={d}
+            className="absolute inset-0 animate-ondas rounded-full border border-dorado/50"
+            style={{ animationDelay: `${d}s` }}
+          />
+        ))}
+        <span className="absolute inset-[18%] overflow-hidden rounded-full bg-tinta-suave shadow-[0_0_30px_-4px_rgba(201,162,39,.6)]">
+          <video
+            src="/videos/ojo-animado.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="h-full w-full object-cover"
+          />
+        </span>
+      </div>
     </div>
   );
 }
@@ -38,21 +55,30 @@ function Ondas() {
 export default function Terapias() {
   return (
     <section id="terapias" className="grano relative scroll-mt-14 bg-tinta-suave text-crema/90 md:scroll-mt-16">
-      {/* Fondo animado (shader), de la paleta del sitio — ver
-          ShaderBackground.tsx. Va "pegado" (sticky) a la pantalla mientras
-          se scrollea el capítulo entero, y recién se despega al llegar al
-          final — el -mt-[100vh] del wrapper de abajo cancela el espacio
-          que reserva el sticky, para que el contenido arranque pegado
-          arriba en vez de dejar un hueco. Así el shader se ve en la escala
-          de una pantalla (como fue diseñado) en vez de estirado a lo largo
-          de todo el capítulo.
+      {/* Fondo de video (humo de sahumerio dorado), "pegado" (sticky) a la
+          pantalla mientras se scrollea el capítulo entero, y recién se
+          despega al llegar al final — el -mt-[100vh] del wrapper de abajo
+          cancela el espacio que reserva el sticky, para que el contenido
+          arranque pegado arriba en vez de dejar un hueco. Mismo truco que
+          el fondo de Piedras.
           La sección NO puede tener overflow-hidden: un ancestro con
           overflow distinto de "visible" rompe el position:sticky de sus
           descendientes. Por eso los dos círculos decorativos, que sí
           necesitan recortarse, van en su propio contenedor con
-          overflow-hidden — separado del que tiene el shader. */}
+          overflow-hidden — separado del que tiene el video. */}
       <div aria-hidden className="pointer-events-none sticky top-0 -z-10 h-screen w-full">
-        <ShaderBackground className="absolute inset-0 h-full w-full" />
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/videos/sahumerio-poster.jpg"
+          className="absolute inset-0 h-full w-full object-cover"
+        >
+          <source src="/videos/sahumerio.mp4" type="video/mp4" />
+        </video>
+        <div aria-hidden className="absolute inset-0 bg-tinta-suave/55" />
       </div>
 
       <div className="relative z-10 -mt-[100vh] overflow-hidden">
@@ -163,6 +189,7 @@ export default function Terapias() {
             <Aparecer key={f.alt} demora={i * 90}>
               <Foto
                 src={f.src}
+                video={f.video}
                 alt={f.alt}
                 ayuda="/public/fotos/terapias"
                 className={`aspect-[3/4] rounded-t-full rounded-b-3xl border border-tinta-borde bg-tinta text-dorado/60 ${
