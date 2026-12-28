@@ -1,29 +1,20 @@
 import { contacto } from "@/config/contacto";
 import { linkMapa } from "@/lib/whatsapp";
 import BotonWhatsApp from "./BotonWhatsApp";
-import { Foto } from "./Medios";
+import { Foto, Logo } from "./Medios";
 import { IconoInstagram, IconoMail, IconoReloj, IconoUbicacion } from "./Iconos";
 
-const hilos = ["Un corte", "Una pausa", "Una piedra"];
-
 export default function Visitanos() {
-  const { direccion, horarios, email, instagram, whatsapp, textos } = contacto;
+  const { direccion, horarios, email, instagram, textos } = contacto;
 
   return (
     <section id="visitanos" className="grano relative scroll-mt-14 overflow-hidden bg-tinta text-crema md:scroll-mt-16">
       <div aria-hidden className="pointer-events-none absolute left-1/2 top-0 h-[28rem] w-[28rem] -translate-x-1/2 rounded-full bg-cobre/20 blur-3xl" />
 
       <div className="relative mx-auto max-w-4xl px-4 pb-16 pt-6 text-center md:px-6 md:pb-24">
-        {/* El collar se cierra: las tres cuentas juntas */}
-        <div aria-hidden className="mx-auto flex w-fit items-center gap-6">
-          {["#221912", "#C9A227", "#B8823D"].map((c) => (
-            <span key={c} className="h-4 w-4 rounded-full ring-1 ring-cobre ring-offset-4 ring-offset-tinta" style={{ background: c }} />
-          ))}
-        </div>
+        {/* La marca que cierra el recorrido por los 3 capítulos */}
+        <Logo src="/logos/estrella.png" alt="" pendiente="" className="mx-auto h-10 w-10 opacity-90" />
 
-        <p className="mt-8 text-[11px] font-semibold uppercase tracking-[0.3em] text-cobre-claro">
-          {hilos.join(" · ")}
-        </p>
         <h2 className="mt-5 font-display text-[2.8rem] leading-[1] tracking-tight sm:text-6xl md:text-8xl">
           {textos.tituloContacto}
         </h2>
@@ -31,7 +22,6 @@ export default function Visitanos() {
 
         <div className="mt-10 flex flex-col items-center gap-3">
           <BotonWhatsApp tamano="lg" className="w-full sm:w-auto" />
-          <p className="text-sm text-crema/55">WhatsApp {whatsapp.textoVisible}</p>
         </div>
 
         <div className="mt-14 grid gap-3 text-left sm:grid-cols-2">
