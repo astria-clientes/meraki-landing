@@ -198,11 +198,6 @@ export default function Terapias() {
             Consultar por una sesión
           </BotonWhatsApp>
         </div>
-
-          <p className="mt-10 max-w-3xl text-xs leading-relaxed text-crema/45">
-            Las terapias alternativas son un acompañamiento complementario para el bienestar. No reemplazan
-            diagnósticos ni tratamientos médicos o psicológicos.
-          </p>
         </div>
       </div>
     </section>
