@@ -16,3 +16,9 @@ export function linkMapa() {
   if (linkMapa) return linkMapa;
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${calle}, ${ciudad}`)}`;
 }
+
+/** Mapa embebido (iframe) con la dirección — no necesita API key de Google. */
+export function linkMapaEmbebido() {
+  const { calle, ciudad } = contacto.direccion;
+  return `https://www.google.com/maps?q=${encodeURIComponent(`${calle}, ${ciudad}`)}&output=embed`;
+}
