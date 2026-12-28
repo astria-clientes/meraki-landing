@@ -1,4 +1,3 @@
-import { marca } from "@/data/marca";
 import { profesionales, videos } from "@/data/peluqueria";
 import { textos } from "@/data/textos";
 import Aparecer from "./Aparecer";
@@ -6,7 +5,7 @@ import { EncabezadoCapitulo } from "./Capitulo";
 import { IconoFlecha } from "./Iconos";
 import AccordionGallery from "./AccordionGallery";
 import CarruselFotos from "./CarruselFotos";
-import { Foto, Logo } from "./Medios";
+import { Foto } from "./Medios";
 import PerfilEquipo from "./PerfilEquipo";
 
 export default function Peluqueria() {
@@ -38,7 +37,7 @@ export default function Peluqueria() {
             toda la primera pantalla, como una mini-portada propia del
             capítulo — recién al deslizar aparecen las fichas y las fotos.
             En PC se mantiene como antes, sin ese alto forzado. */}
-        <div className="flex min-h-[calc(100svh-4.5rem)] flex-col-reverse justify-center gap-8 md:min-h-0 md:flex-row md:items-end md:justify-between">
+        <div className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center md:min-h-0">
           <EncabezadoCapitulo
             numero="01"
             cuenta="#221912"
@@ -50,13 +49,6 @@ export default function Peluqueria() {
               </>
             }
             bajada={textos.capitulos.peluqueria.bajada}
-          />
-          {/* Logo de MERAKI — se usa específicamente en este capítulo */}
-          <Logo
-            src={marca.logoMeraki}
-            alt="Logo de Meraki"
-            pendiente="Logo Meraki"
-            className="h-24 w-24 shrink-0 text-crema/60 md:h-36 md:w-36"
           />
         </div>
 
