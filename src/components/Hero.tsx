@@ -9,45 +9,6 @@ import BotonWhatsApp from "./BotonWhatsApp";
 import { IconoFlecha } from "./Iconos";
 import { useNavegacionHoja } from "./TransicionHoja";
 
-/* Geometría sagrada, la misma que cuelga en las fotos reales del local
- * (la flor de la vida y el Sri Yantra enmarcados en la peluquería) —
- * acá como trazo fino de fondo, no como ícono grande. La tercera, el
- * merkaba, es la propia estrella de la marca. */
-function FlorDeVida({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="0.6" aria-hidden className={className}>
-      <circle cx="50" cy="50" r="15" />
-      <circle cx="65" cy="50" r="15" />
-      <circle cx="57.5" cy="37" r="15" />
-      <circle cx="42.5" cy="37" r="15" />
-      <circle cx="35" cy="50" r="15" />
-      <circle cx="42.5" cy="63" r="15" />
-      <circle cx="57.5" cy="63" r="15" />
-    </svg>
-  );
-}
-
-function SriYantra({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="0.6" aria-hidden className={className}>
-      <circle cx="50" cy="50" r="42" />
-      <polygon points="50,10 90,80 10,80" />
-      <polygon points="50,90 10,20 90,20" />
-      <polygon points="50,28 74,68 26,68" />
-      <polygon points="50,72 26,32 74,32" />
-    </svg>
-  );
-}
-
-function Merkaba({ className = "" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="0.6" aria-hidden className={className}>
-      <polygon points="50,12 88,80 12,80" />
-      <polygon points="50,88 12,20 88,20" />
-    </svg>
-  );
-}
-
 const capitulos = [
   {
     href: "/peluqueria",
@@ -55,7 +16,6 @@ const capitulos = [
     texto: "Peluquería unisex - barbería",
     numeral: "text-tinta",
     tinte: "bg-tinta/[0.035] group-hover:bg-tinta/[0.06]",
-    Geometria: FlorDeVida,
     icono: textos.capitulos.peluqueria.icono,
   },
   {
@@ -64,7 +24,6 @@ const capitulos = [
     texto: "Terapias holísticas - acompañamiento terapéutico",
     numeral: "text-dorado-oscuro",
     tinte: "bg-dorado/5 group-hover:bg-dorado/[0.09]",
-    Geometria: SriYantra,
     icono: textos.capitulos.terapias.icono,
   },
   {
@@ -73,7 +32,6 @@ const capitulos = [
     texto: "Bijou & piedras semipreciosas",
     numeral: "text-cobre-oscuro",
     tinte: "bg-cobre/5 group-hover:bg-cobre/[0.09]",
-    Geometria: Merkaba,
     icono: textos.capitulos.piedras.icono,
   },
 ];
@@ -179,8 +137,6 @@ export default function Hero() {
                   onClick={(e) => alTocarCapitulo(e, c.href)}
                   className={`group relative flex items-center gap-4 overflow-hidden border-b border-tinta/10 py-6 transition-colors duration-500 sm:gap-8 sm:py-8 md:gap-5 md:border-b-0 md:bg-transparent md:py-4 ${c.tinte}`}
                 >
-                  <c.Geometria className="pointer-events-none absolute -left-6 top-1/2 h-32 w-32 -translate-y-1/2 opacity-[0.07] transition-all duration-500 ease-out group-hover:opacity-[0.14] sm:h-48 sm:w-48 md:-left-3 md:h-28 md:w-28" />
-
                   {c.icono ? (
                     <span className="relative h-14 w-14 shrink-0 transition-transform duration-500 ease-out group-hover:-translate-y-1 sm:h-20 sm:w-20 md:h-16 md:w-16">
                       <Image src={c.icono} alt="" fill sizes="80px" className="object-contain" />
