@@ -12,7 +12,9 @@
  * ========================================================================== */
 import peluqueriaJson from "../../content/peluqueria.json";
 
-export type MedioPerfil = { src: string | null; video?: string | null };
+import type { Medio } from "@/components/RotacionMedios";
+
+export type MedioPerfil = Medio;
 
 export type Profesional = {
   nombre: string;

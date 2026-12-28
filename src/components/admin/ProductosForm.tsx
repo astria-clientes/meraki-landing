@@ -8,8 +8,22 @@ import { TablaLista, VistaEdicion } from "./Tabla";
 
 type Categoria = "dijes" | "collares" | "accesorios";
 type CategoriaItem = { id: Categoria; nombre: string };
-type Producto = { id: string; nombre: string; categoria: Categoria; piedra?: string; imagen: string | null };
+type Producto = { id: string; nombre: string; categoria: Categoria; piedra?: string; imagenes: string[] };
 type Productos = { categorias: CategoriaItem[]; productos: Producto[] };
+
+function CampoImagenes({ value, onChange }: { value: string[]; onChange: (v: string[]) => void }) {
+  const items = value.map((src) => ({ src }));
+  return (
+    <ListaObjetos<{ src: string | null }>
+      value={items}
+      onChange={(v) => onChange(v.map((it) => it.src).filter((s): s is string => !!s))}
+      nuevo={() => ({ src: null })}
+      titulo={(_, i) => `Foto ${i + 1}`}
+    >
+      {(it, actualizar) => <CampoImagen value={it.src} onChange={(v) => actualizar({ src: v })} />}
+    </ListaObjetos>
+  );
+}
 
 const OPCIONES_CATEGORIA = [
   { valor: "dijes", etiqueta: "Dijes" },
@@ -70,8 +84,11 @@ export default function ProductosForm() {
                   <Texto value={producto.piedra ?? ""} onChange={(v) => actualizarProducto(editando!, { piedra: v })} />
                 </Campo>
               </div>
-              <Campo label="Foto">
-                <CampoImagen value={producto.imagen} onChange={(v) => actualizarProducto(editando!, { imagen: v })} />
+              <Campo label="Fotos" ayuda="Podés cargar más de una — van a rotar solas en la tarjeta del catálogo.">
+                <CampoImagenes
+                  value={producto.imagenes}
+                  onChange={(v) => actualizarProducto(editando!, { imagenes: v })}
+                />
               </Campo>
               <Campo label="Id interno" ayuda="Solo se usa internamente, no se ve en la página. Sin espacios.">
                 <Texto value={producto.id} onChange={(v) => actualizarProducto(editando!, { id: v })} />
@@ -88,7 +105,7 @@ export default function ProductosForm() {
               items={d.productos}
               etiquetaNuevo="+ Nueva pieza"
               onNuevo={() => {
-                const nuevo: Producto = { id: "", nombre: "", categoria: "dijes", piedra: "", imagen: null };
+                const nuevo: Producto = { id: "", nombre: "", categoria: "dijes", piedra: "", imagenes: [] };
                 set({ ...d, productos: [...d.productos, nuevo] });
                 setEditando(d.productos.length);
               }}
@@ -99,7 +116,7 @@ export default function ProductosForm() {
                   label: "Pieza",
                   render: (p) => (
                     <div className="flex items-center gap-3">
-                      <Miniatura src={p.imagen} />
+                      <Miniatura src={p.imagenes[0] ?? null} />
                       <span className="font-medium text-tinta">{p.nombre || "Sin nombre"}</span>
                     </div>
                   ),

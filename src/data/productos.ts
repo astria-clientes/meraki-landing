@@ -1,10 +1,10 @@
 /* ==========================================================================
  *  CATÁLOGO DE BIJOU  (capítulo 03)
  *  El contenido real vive en /content/productos.json (editable a mano o
- *  desde /admin — ahí también se sube la foto de cada pieza).
+ *  desde /admin — ahí también se suben las fotos de cada pieza).
  *   - id:        único, sin espacios (ej. "dije-amatista-2")
  *   - categoria: "dijes" | "collares" | "accesorios"
- *   - imagen:    ruta dentro de /public o null
+ *   - imagenes:  rutas dentro de /public (puede ir vacío o tener varias)
  *  Sin precios: el valor se consulta por WhatsApp (el botón ya lleva el
  *  nombre de la pieza).
  * ========================================================================== */
@@ -17,7 +17,7 @@ export type Producto = {
   nombre: string;
   categoria: Categoria;
   piedra?: string;
-  imagen: string | null;
+  imagenes: string[];
 };
 
 const data = productosJson as { categorias: { id: Categoria; nombre: string }[]; productos: Producto[] };

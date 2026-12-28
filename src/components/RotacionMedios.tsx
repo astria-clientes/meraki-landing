@@ -9,8 +9,9 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
-import type { MedioPerfil } from "@/data/peluqueria";
 import { Foto } from "./Medios";
+
+export type Medio = { src: string | null; video?: string | null };
 
 export default function RotacionMedios({
   items,
@@ -21,7 +22,7 @@ export default function RotacionMedios({
   viva = false,
   degradado = false,
 }: {
-  items: MedioPerfil[];
+  items: Medio[];
   alt: string;
   className?: string;
   sizes?: string;

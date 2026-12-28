@@ -5,7 +5,7 @@ import { contacto } from "@/config/contacto";
 import { categorias, productos, type Categoria } from "@/data/productos";
 import { conNombre, waLink } from "@/lib/whatsapp";
 import { IconoWhatsApp } from "./Iconos";
-import { Foto } from "./Medios";
+import RotacionMedios from "./RotacionMedios";
 
 function Chip({ activo, onClick, children }: { activo: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
@@ -45,10 +45,9 @@ export default function Catalogo() {
             key={p.id}
             className="group flex flex-col overflow-hidden rounded-3xl bg-crema/10 ring-1 ring-crema/15 backdrop-blur-md"
           >
-            <Foto
-              src={p.imagen}
+            <RotacionMedios
+              items={p.imagenes.length ? p.imagenes.map((src) => ({ src })) : [{ src: null }]}
               alt={p.nombre}
-              ayuda="/public/productos"
               className="aspect-square bg-tinta/40 text-crema/40"
               sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
             />
