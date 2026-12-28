@@ -7,7 +7,7 @@
  * ========================================================================== */
 import textosJson from "../../content/textos.json";
 
-type Capitulo = { tituloLinea1: string; tituloLinea2: string; bajada: string };
+type Capitulo = { tituloLinea1: string; tituloLinea2: string; bajada: string; icono: string | null };
 
 type Textos = {
   hero: { eslogan: string; bajada: string };

@@ -1,9 +1,9 @@
 "use client";
 
-import { Campo, Parrafo, Texto } from "./Campos";
+import { Campo, CampoImagen, Parrafo, Texto } from "./Campos";
 import { Seccion } from "./Seccion";
 
-type Capitulo = { tituloLinea1: string; tituloLinea2: string; bajada: string };
+type Capitulo = { tituloLinea1: string; tituloLinea2: string; bajada: string; icono: string | null };
 type Textos = {
   hero: { eslogan: string; bajada: string };
   capitulos: { peluqueria: Capitulo; terapias: Capitulo; piedras: Capitulo };
@@ -28,6 +28,12 @@ function CampoCapitulo({
       </div>
       <Campo label="Bajada">
         <Parrafo value={cap.bajada} onChange={(v) => onChange({ bajada: v })} filas={3} />
+      </Campo>
+      <Campo
+        label="Ícono del capítulo (en la portada, reemplaza al número)"
+        ayuda="Una imagen chica y cuadrada funciona mejor. Si queda vacío, se sigue mostrando el número."
+      >
+        <CampoImagen value={cap.icono} onChange={(v) => onChange({ icono: v })} />
       </Campo>
     </div>
   );
