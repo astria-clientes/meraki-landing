@@ -5,7 +5,8 @@ import { textos } from "@/data/textos";
 import Aparecer from "./Aparecer";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { EncabezadoCapitulo } from "./Capitulo";
-import { Foto, Logo } from "./Medios";
+import GaleriaTerapias from "./GaleriaTerapias";
+import { Logo } from "./Medios";
 import RelatoTerapia from "./RelatoTerapia";
 
 /** El ojo, animado (parpadea y se le ilumina la pupila), con las ondas de la
@@ -183,21 +184,11 @@ export default function Terapias() {
           ))}
         </div>
 
-        {/* Fotos reales de sesiones y ambiente — con forma de arco */}
-        <div className="mt-16 grid grid-cols-2 gap-3 md:mt-24 md:grid-cols-4 md:gap-5">
-          {fotosTerapias.map((f, i) => (
-            <Aparecer key={f.alt} demora={i * 90}>
-              <Foto
-                src={f.src}
-                video={f.video}
-                alt={f.alt}
-                ayuda="/public/fotos/terapias"
-                className={`aspect-[3/4] rounded-t-full rounded-b-3xl border border-tinta-borde bg-tinta text-dorado/60 ${
-                  i % 2 === 1 ? "md:translate-y-8" : ""
-                }`}
-              />
-            </Aparecer>
-          ))}
+        {/* Fotos y videos reales de sesiones y ambiente — con forma de arco,
+            en un carrusel: se desliza con el dedo en celular, y entran las
+            4 juntas en fila en desktop (ver GaleriaTerapias.tsx). */}
+        <div className="mt-16 md:mt-24">
+          <GaleriaTerapias items={fotosTerapias} />
         </div>
 
         <div className="mt-16 flex flex-col items-start gap-6 md:mt-24 md:flex-row md:items-center md:justify-between">
