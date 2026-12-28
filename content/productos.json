@@ -68,6 +68,13 @@
       "categoria": "accesorios",
       "piedra": "Ojo de tigre",
       "imagen": null
+    },
+    {
+      "id": "Dije-Ojodetigre",
+      "nombre": "León tallado en ojo de tigre",
+      "categoria": "dijes",
+      "piedra": "Ojo de tigre",
+      "imagen": "/uploads/1798428185369-ojos-de-tigress.jpeg"
     }
   ]
 }
