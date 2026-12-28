@@ -62,7 +62,7 @@ export default function TextosForm() {
 
           <section>
             <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-tinta/50">
-              Capítulo 01 · Peluquería & barbería
+              Peluquería & barbería
             </h3>
             <CampoCapitulo
               cap={d.capitulos.peluqueria}
@@ -72,7 +72,7 @@ export default function TextosForm() {
 
           <section>
             <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-tinta/50">
-              Capítulo 02 · Terapias
+              Terapias
             </h3>
             <CampoCapitulo
               cap={d.capitulos.terapias}
@@ -82,7 +82,7 @@ export default function TextosForm() {
 
           <section>
             <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-tinta/50">
-              Capítulo 03 · Piedras & bijou
+              Piedras & bijou
             </h3>
             <CampoCapitulo
               cap={d.capitulos.piedras}

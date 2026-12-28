@@ -5,7 +5,7 @@ import Piedras from "@/components/Piedras";
 export const metadata: Metadata = {
   title: "Piedras & bijou — Meraki",
   description:
-    "Capítulo 03 · La piedra. Catálogo de bijou con piedras semipreciosas y la colección educativa de más de 70 minerales de Diego.",
+    "La piedra. Catálogo de bijou con piedras semipreciosas y la colección educativa de más de 70 minerales de Diego.",
 };
 
 export default function PiedrasPage() {

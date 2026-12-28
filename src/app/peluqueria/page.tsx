@@ -4,7 +4,7 @@ import Peluqueria from "@/components/Peluqueria";
 
 export const metadata: Metadata = {
   title: "Peluquería & barbería — Meraki",
-  description: "Capítulo 01 · El oficio. Barbería y peluquería unisex con Diego y Ayelen, en Plottier.",
+  description: "El oficio. Barbería y peluquería unisex con Diego y Ayelen, en Plottier.",
 };
 
 export default function PeluqueriaPage() {
