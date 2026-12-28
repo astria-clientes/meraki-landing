@@ -76,9 +76,10 @@ export default function Hero() {
         onScroll={alScrollear}
         className="sin-scrollbar relative flex snap-x snap-mandatory overflow-x-auto md:mx-auto md:grid md:max-w-6xl md:snap-none md:grid-cols-[1.25fr_1fr] md:items-center md:gap-10 md:overflow-visible md:px-6"
       >
-        {/* Slide 1: presentación */}
-        <div className="w-full shrink-0 snap-center px-4 pb-14 pt-10 md:w-auto md:shrink md:px-0 md:pb-24 md:pt-24">
-          <div>
+        {/* Slide 1: presentación — ocupa toda la pantalla en celular, para
+            que el footer no asome debajo sin deslizar antes a propósito. */}
+        <div className="flex min-h-[100svh] w-full shrink-0 snap-center flex-col justify-between px-4 pb-8 pt-10 md:block md:min-h-0 md:w-auto md:shrink md:px-0 md:pb-24 md:pt-24">
+          <div className="flex flex-1 flex-col justify-center md:block md:flex-none">
             <div className="flex items-center gap-2 sm:gap-3 md:gap-4">
               <h1 className="font-display text-[3.6rem] leading-[0.85] tracking-[-0.03em] text-tinta sm:text-[5.5rem] md:text-[8.5rem]">
                 Meraki
@@ -93,18 +94,8 @@ export default function Hero() {
               <span lang="el">μεράκι</span> {textos.hero.eslogan}
             </p>
             <p className="mt-8 max-w-md text-[17px] leading-relaxed text-tinta/80 md:text-lg">{textos.hero.bajada}</p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <BotonWhatsApp tamano="lg" variante="calmo">
-                Contactanos
-              </BotonWhatsApp>
-              <button
-                type="button"
-                onClick={() => irASlide(1)}
-                className="group inline-flex items-center justify-center gap-2 rounded-full px-5 py-4 text-[15px] font-semibold text-tinta/80 transition-colors hover:text-cobre md:hidden"
-              >
-                Ver los capítulos
-                <IconoFlecha className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </button>
+            <div className="mt-9 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
+              <BotonWhatsApp variante="calmo">Contactanos</BotonWhatsApp>
               <Link
                 href="/peluqueria"
                 onClick={(e) => alTocarCapitulo(e, "/peluqueria")}
@@ -128,7 +119,7 @@ export default function Hero() {
             que cuelga en las fotos reales) — en el celular, franjas
             completas con separadores finos; en PC, integrados al fondo
             crema, sin caja ni borde. Tocar un capítulo dispara la hoja. */}
-        <div className="flex w-full shrink-0 snap-center flex-col justify-center px-4 pb-14 md:w-auto md:shrink md:block md:px-0 md:pb-0">
+        <div className="flex min-h-[100svh] w-full shrink-0 snap-center flex-col justify-center px-4 pb-14 md:min-h-0 md:w-auto md:shrink md:block md:px-0 md:pb-0">
           <nav aria-label="Los tres capítulos de Meraki" className="border-t border-tinta/10 md:border-t-0">
             {capitulos.map((c, i) => (
               <Aparecer key={c.n} demora={i * 140}>
