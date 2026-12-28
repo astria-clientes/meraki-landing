@@ -10,7 +10,7 @@ import PerfilEquipo from "./PerfilEquipo";
 
 export default function Peluqueria() {
   return (
-    <section id="peluqueria" className="grano scroll-mt-14 bg-tinta text-crema md:scroll-mt-16">
+    <section id="peluqueria" className="grano relative scroll-mt-14 text-crema md:scroll-mt-16">
       {/* Foto real del salón, a todo el ancho: la primera vista al entrar al capítulo. */}
       <div className="relative">
         <Foto
@@ -32,7 +32,27 @@ export default function Peluqueria() {
         </p>
       </div>
 
-      <div className="mx-auto max-w-6xl px-4 pb-20 pt-10 md:px-6 md:pb-28 md:pt-14">
+      {/* Fondo de video (geometría sagrada tallada), "pegado" a la pantalla
+          durante el resto del capítulo — mismo truco que Terapias y Piedras:
+          position:sticky + el -mt-[100vh] del wrapper de abajo cancela el
+          espacio que reserva el sticky. */}
+      <div aria-hidden className="pointer-events-none sticky top-0 -z-10 h-screen w-full">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/videos/geometria-sagrada-poster.jpg"
+          className="absolute inset-0 h-full w-full object-cover"
+        >
+          <source src="/videos/geometria-sagrada.mp4" type="video/mp4" />
+        </video>
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-tinta/80 via-tinta/85 to-tinta/90" />
+      </div>
+
+      <div className="relative z-10 -mt-[100vh]">
+        <div className="mx-auto max-w-6xl px-4 pb-20 pt-10 md:px-6 md:pb-28 md:pt-14">
         {/* En celular, la presentación (geometría, título, bajada) ocupa casi
             toda la primera pantalla, como una mini-portada propia del
             capítulo — recién al deslizar aparecen las fichas y las fotos.
@@ -75,7 +95,7 @@ export default function Peluqueria() {
             <AccordionGallery
               items={videos
                 .filter((v) => v.poster)
-                .map((v) => ({ image: v.poster as string, label: v.titulo }))}
+                .map((v) => ({ image: v.poster as string, video: v.src ?? undefined, label: v.titulo }))}
               defaultIndex={0}
               height={420}
               gap={10}
@@ -90,10 +110,11 @@ export default function Peluqueria() {
             <CarruselFotos
               items={videos
                 .filter((v) => v.poster)
-                .map((v) => ({ image: v.poster as string, label: v.titulo }))}
+                .map((v) => ({ image: v.poster as string, video: v.src ?? undefined, label: v.titulo }))}
             />
           </div>
         </div>
+      </div>
       </div>
     </section>
   );

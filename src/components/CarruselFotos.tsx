@@ -18,6 +18,7 @@ import "./CarruselFotos.css";
 
 export type ItemCarrusel = {
   image: string;
+  video?: string;
   label?: string;
 };
 
@@ -44,7 +45,13 @@ export default function CarruselFotos({
         {items.map((item, i) => (
           <SwiperSlide key={i}>
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[22px]">
-              <Image src={item.image} alt={item.label || ""} fill sizes="80vw" style={{ objectFit: "cover" }} />
+              {item.video ? (
+                <video autoPlay muted loop playsInline poster={item.image} className="h-full w-full object-cover">
+                  <source src={item.video} type="video/mp4" />
+                </video>
+              ) : (
+                <Image src={item.image} alt={item.label || ""} fill sizes="80vw" style={{ objectFit: "cover" }} />
+              )}
               {item.label && (
                 <>
                   <div

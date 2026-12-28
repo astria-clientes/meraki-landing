@@ -17,6 +17,7 @@ import "./AccordionGallery.css";
 
 export type ItemGaleria = {
   image: string;
+  video?: string;
   label?: string;
   link?: string;
   alt?: string;
@@ -107,14 +108,27 @@ export default function AccordionGallery({
             aria-label={item.label}
           >
             <span className="ag-panel__media">
-              <Image
-                src={item.image}
-                alt={item.alt || item.label || ""}
-                fill
-                sizes="60vw"
-                style={{ objectFit: "cover" }}
-                draggable={false}
-              />
+              {item.video ? (
+                <video
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  poster={item.image}
+                  className="h-full w-full object-cover"
+                >
+                  <source src={item.video} type="video/mp4" />
+                </video>
+              ) : (
+                <Image
+                  src={item.image}
+                  alt={item.alt || item.label || ""}
+                  fill
+                  sizes="60vw"
+                  style={{ objectFit: "cover" }}
+                  draggable={false}
+                />
+              )}
             </span>
             <span className="ag-panel__dim" aria-hidden="true" />
             <span className="ag-panel__overlay" aria-hidden="true" />

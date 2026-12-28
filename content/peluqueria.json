@@ -31,8 +31,8 @@
   ],
   "videos": [
     { "src": null, "poster": "/fotos/local/salon-general.jpg", "titulo": "El local", "formato": "vertical" },
-    { "src": null, "poster": "/fotos/equipo/estacion-diego.jpg", "titulo": "Barbería en acción", "formato": "vertical" },
-    { "src": null, "poster": "/fotos/equipo/estacion-ayelen.jpg", "titulo": "Tratamiento capilar", "formato": "vertical" },
-    { "src": null, "poster": "/fotos/local/vitrina-productos.jpg", "titulo": "Los productos que usamos", "formato": "vertical" }
+    { "src": "/videos/tijeras-cuero.mp4", "poster": "/videos/tijeras-cuero-poster.jpg", "titulo": "Barbería en acción", "formato": "vertical" },
+    { "src": "/videos/peine-cabello.mp4", "poster": "/videos/peine-cabello-poster.jpg", "titulo": "Tratamiento capilar", "formato": "vertical" },
+    { "src": "/videos/frascos-productos.mp4", "poster": "/videos/frascos-productos-poster.jpg", "titulo": "Los productos que usamos", "formato": "vertical" }
   ]
 }
