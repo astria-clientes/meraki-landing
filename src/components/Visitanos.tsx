@@ -71,7 +71,7 @@ export default function Visitanos() {
         </div>
 
         {/* Mapa embebido con la ubicación exacta — para ver dónde queda sin salir del sitio */}
-        <div className="mt-6 overflow-hidden rounded-3xl border border-tinta-borde">
+        <div className="relative mt-6 overflow-hidden rounded-3xl border border-tinta-borde">
           <iframe
             title="Ubicación de Meraki en el mapa"
             src={linkMapaEmbebido()}
@@ -79,6 +79,14 @@ export default function Visitanos() {
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
           />
+          <a
+            href={linkMapa()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="absolute bottom-4 left-1/2 inline-flex -translate-x-1/2 items-center gap-2 rounded-full bg-cobre px-5 py-2.5 text-sm font-semibold text-crema shadow-lg shadow-tinta/40 transition-colors hover:bg-cobre-claro"
+          >
+            <IconoUbicacion className="h-4 w-4" /> Cómo llegar al local
+          </a>
         </div>
 
         {(email || instagram) && (
