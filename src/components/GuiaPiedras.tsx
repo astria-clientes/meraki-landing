@@ -1,13 +1,14 @@
 "use client";
 
+import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import { contacto } from "@/config/contacto";
 import { coloresChakra, piedras, type Piedra } from "@/data/piedras";
-import { productos } from "@/data/productos";
+import { productos, type Producto } from "@/data/productos";
 import { conNombre, waLink } from "@/lib/whatsapp";
 import Gema from "./Gema";
-import { IconoCerrar, IconoWhatsApp } from "./Iconos";
+import { IconoCerrar, IconoFlecha, IconoWhatsApp } from "./Iconos";
 import { Foto } from "./Medios";
 import TarjetaProducto from "./TarjetaProducto";
 
@@ -78,8 +79,109 @@ function Tarjeta({ p, onAbrir }: { p: Piedra; onAbrir: () => void }) {
   );
 }
 
+function PaginaInfo({ p }: { p: Piedra }) {
+  return (
+    <motion.div
+      key="info"
+      initial={{ opacity: 0, x: -16 }}
+      animate={{ opacity: 1, x: 0 }}
+      exit={{ opacity: 0, x: -16 }}
+      transition={{ duration: 0.3, ease: [0.42, 0, 0.2, 1] }}
+    >
+      <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-cobre-claro">{p.tipo}</p>
+      <h3 className="mt-2 font-display text-3xl md:text-4xl">{p.nombre}</h3>
+      <div className="mt-3">
+        <Chakras p={p} />
+      </div>
+
+      <div className="mt-4 space-y-3 text-[15px] leading-relaxed text-crema/80">
+        <p>
+          <span className="font-semibold text-crema">Energética. </span>
+          {p.energetica}
+        </p>
+        <p>
+          <span className="font-semibold text-crema">Emocional. </span>
+          {p.emocional}
+        </p>
+        <p>
+          <span className="font-semibold text-crema">Espiritual. </span>
+          {p.espiritual}
+        </p>
+        <p>
+          <span className="font-semibold text-crema">En una sesión con Diego. </span>
+          {p.armonizacion}
+        </p>
+        <p className="text-crema/70">{p.descripcion}</p>
+      </div>
+
+      <a
+        href={waLink(conNombre(contacto.mensajesWhatsApp.piedra, p.nombre))}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-cobre px-6 py-4 text-base font-semibold text-crema transition-colors hover:bg-cobre-oscuro md:w-auto"
+      >
+        <IconoWhatsApp className="h-5 w-5" /> Consultar por esta piedra
+      </a>
+    </motion.div>
+  );
+}
+
+function PaginaProductos({
+  p,
+  relacionados,
+  onVolver,
+}: {
+  p: Piedra;
+  relacionados: Producto[];
+  onVolver: () => void;
+}) {
+  return (
+    <motion.div
+      key="productos"
+      initial={{ opacity: 0, x: 16 }}
+      animate={{ opacity: 1, x: 0 }}
+      exit={{ opacity: 0, x: 16 }}
+      transition={{ duration: 0.3, ease: [0.42, 0, 0.2, 1] }}
+    >
+      <button
+        type="button"
+        onClick={onVolver}
+        className="flex items-center gap-1.5 text-sm font-semibold text-dorado-claro hover:underline"
+      >
+        <IconoFlecha className="h-3.5 w-3.5 rotate-180" /> Volver a {p.nombre}
+      </button>
+
+      <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.2em] text-crema/45">
+        Accesorios relacionados con {p.nombre.toLowerCase()}
+      </p>
+
+      {relacionados.length > 0 ? (
+        <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          {relacionados.map((prod) => (
+            <TarjetaProducto key={prod.id} p={prod} />
+          ))}
+        </ul>
+      ) : (
+        <p className="mt-3 text-[15px] leading-relaxed text-crema/70">
+          Todavía no hay piezas cargadas en el catálogo con esta piedra. Consultanos por WhatsApp, puede que Diego
+          tenga algo armado a pedido.
+        </p>
+      )}
+
+      <a
+        href={waLink(conNombre(contacto.mensajesWhatsApp.piedra, p.nombre))}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-cobre px-6 py-4 text-base font-semibold text-crema transition-colors hover:bg-cobre-oscuro md:w-auto"
+      >
+        <IconoWhatsApp className="h-5 w-5" /> Consultar por esta piedra
+      </a>
+    </motion.div>
+  );
+}
+
 function PanelPiedra({ p, onCerrar }: { p: Piedra; onCerrar: () => void }) {
-  const [verMas, setVerMas] = useState(false);
+  const [pagina, setPagina] = useState<"info" | "productos">("info");
   const relacionados = useMemo(
     () => productos.filter((prod) => prod.piedra && normalizar(prod.piedra) === normalizar(p.nombre)),
     [p.nombre]
@@ -88,6 +190,8 @@ function PanelPiedra({ p, onCerrar }: { p: Piedra; onCerrar: () => void }) {
   useEffect(() => {
     const alTeclear = (e: KeyboardEvent) => {
       if (e.key === "Escape") onCerrar();
+      if (e.key === "ArrowRight") setPagina("productos");
+      if (e.key === "ArrowLeft") setPagina("info");
     };
     document.addEventListener("keydown", alTeclear);
     const overflowOriginal = document.body.style.overflow;
@@ -121,66 +225,35 @@ function PanelPiedra({ p, onCerrar }: { p: Piedra; onCerrar: () => void }) {
               <Gema id={p.id} color={p.color} className="h-28 w-28" />
             </div>
           )}
+
+          {/* Flecha para pasar a ver los accesorios relacionados, sin cerrar el panel */}
+          <button
+            type="button"
+            onClick={() => setPagina(pagina === "info" ? "productos" : "info")}
+            className="mt-4 flex w-full items-center justify-center gap-2 rounded-full border border-crema/20 px-4 py-2.5 text-[13px] font-semibold text-crema/80 transition-colors hover:border-dorado-claro hover:text-dorado-claro"
+          >
+            {pagina === "info" ? (
+              <>
+                Conocé nuestros accesorios relacionados
+                <IconoFlecha className="h-3.5 w-3.5" />
+              </>
+            ) : (
+              <>
+                <IconoFlecha className="h-3.5 w-3.5 rotate-180" />
+                Volver a la piedra
+              </>
+            )}
+          </button>
         </div>
 
         <div className="sin-scrollbar overflow-y-auto p-6 pt-2 md:w-[62%] md:p-8">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-cobre-claro">{p.tipo}</p>
-          <h3 className="mt-2 font-display text-3xl md:text-4xl">{p.nombre}</h3>
-          <div className="mt-3">
-            <Chakras p={p} />
-          </div>
-
-          <p className="mt-4 text-[15px] leading-relaxed text-crema/85">{p.energetica}</p>
-
-          <a
-            href={waLink(conNombre(contacto.mensajesWhatsApp.piedra, p.nombre))}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-cobre px-6 py-4 text-base font-semibold text-crema transition-colors hover:bg-cobre-oscuro md:w-auto"
-          >
-            <IconoWhatsApp className="h-5 w-5" /> Consultar por esta piedra
-          </a>
-
-          {relacionados.length > 0 && (
-            <div className="mt-7 border-t border-crema/10 pt-6">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-crema/45">
-                Piezas con {p.nombre.toLowerCase()} en el catálogo
-              </p>
-              <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
-                {relacionados.map((prod) => (
-                  <TarjetaProducto key={prod.id} p={prod} />
-                ))}
-              </ul>
-            </div>
-          )}
-
-          <div className={`${relacionados.length > 0 ? "mt-6" : "mt-7"} border-t border-crema/10 pt-5`}>
-            <button
-              type="button"
-              onClick={() => setVerMas((v) => !v)}
-              aria-expanded={verMas}
-              className="text-sm font-semibold text-dorado-claro hover:underline"
-            >
-              {verMas ? "Mostrar menos" : "Conocé esta piedra en profundidad"}
-            </button>
-            {verMas && (
-              <div className="mt-4 space-y-3 text-[15px] leading-relaxed text-crema/80">
-                <p>
-                  <span className="font-semibold text-crema">Emocional. </span>
-                  {p.emocional}
-                </p>
-                <p>
-                  <span className="font-semibold text-crema">Espiritual. </span>
-                  {p.espiritual}
-                </p>
-                <p>
-                  <span className="font-semibold text-crema">En una sesión con Diego. </span>
-                  {p.armonizacion}
-                </p>
-                <p className="text-crema/70">{p.descripcion}</p>
-              </div>
+          <AnimatePresence mode="wait" initial={false}>
+            {pagina === "info" ? (
+              <PaginaInfo key="info" p={p} />
+            ) : (
+              <PaginaProductos key="productos" p={p} relacionados={relacionados} onVolver={() => setPagina("info")} />
             )}
-          </div>
+          </AnimatePresence>
         </div>
       </div>
     </div>,
