@@ -1,64 +1,69 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { createPortal } from "react-dom";
 import { contacto } from "@/config/contacto";
 import { coloresChakra, piedras, type Piedra } from "@/data/piedras";
+import { productos } from "@/data/productos";
 import { conNombre, waLink } from "@/lib/whatsapp";
 import Gema from "./Gema";
-import { IconoWhatsApp } from "./Iconos";
+import { IconoCerrar, IconoWhatsApp } from "./Iconos";
+import { Foto } from "./Medios";
+import TarjetaProducto from "./TarjetaProducto";
 
 const PASO = 12;
 
-function Tarjeta({ p }: { p: Piedra }) {
-  const [abierta, setAbierta] = useState(false);
+/** "Ojo de Tigre" ~ "ojo de tigre": para cruzar el nombre de la piedra con
+ *  el campo "piedra" (texto libre) de cada producto del catálogo. */
+function normalizar(s: string) {
+  return s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+}
+
+function Chakras({ p }: { p: Piedra }) {
+  return (
+    <div className="flex flex-wrap gap-1.5">
+      {p.chakras.map((c) => (
+        <span
+          key={c}
+          className="inline-flex items-center gap-1 rounded-full border border-crema/15 px-2 py-0.5 text-[11px] font-medium text-crema/70"
+        >
+          <span className="h-1.5 w-1.5 rounded-full" style={{ background: coloresChakra[c] ?? p.color }} />
+          {c}
+        </span>
+      ))}
+    </div>
+  );
+}
+
+function Tarjeta({ p, onAbrir }: { p: Piedra; onAbrir: () => void }) {
   return (
     <li className="flex flex-col rounded-3xl bg-crema/10 p-5 ring-1 ring-crema/15 backdrop-blur-md md:p-6">
-      <div className="flex items-start gap-4">
-        <Gema id={p.id} color={p.color} className="h-14 w-14 shrink-0" />
+      <button type="button" onClick={onAbrir} aria-haspopup="dialog" className="flex items-start gap-4 text-left">
+        {p.foto ? (
+          <span className="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl">
+            <Foto src={p.foto} alt="" className="h-full w-full" viva={false} degradado={false} />
+          </span>
+        ) : (
+          <Gema id={p.id} color={p.color} className="h-14 w-14 shrink-0" />
+        )}
         <div className="min-w-0 flex-1">
           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-crema/45">{p.tipo}</p>
           <h4 className="mt-0.5 font-display text-2xl leading-tight text-crema">{p.nombre}</h4>
-          <div className="mt-2 flex flex-wrap gap-1.5">
-            {p.chakras.map((c) => (
-              <span
-                key={c}
-                className="inline-flex items-center gap-1 rounded-full border border-crema/15 px-2 py-0.5 text-[11px] font-medium text-crema/70"
-              >
-                <span className="h-1.5 w-1.5 rounded-full" style={{ background: coloresChakra[c] ?? p.color }} />
-                {c}
-              </span>
-            ))}
+          <div className="mt-2">
+            <Chakras p={p} />
           </div>
         </div>
-      </div>
+      </button>
 
       <p className="mt-4 text-[15px] leading-relaxed text-crema/80">{p.energetica}</p>
 
-      {abierta && (
-        <div className="mt-4 space-y-3 border-t border-crema/10 pt-4 text-[15px] leading-relaxed text-crema/75">
-          <p>
-            <span className="font-semibold text-crema">Emocional. </span>
-            {p.emocional}
-          </p>
-          <p>
-            <span className="font-semibold text-crema">Espiritual. </span>
-            {p.espiritual}
-          </p>
-          <p>
-            <span className="font-semibold text-crema">En una sesión con Diego. </span>
-            {p.armonizacion}
-          </p>
-          <p className="text-crema/70">{p.descripcion}</p>
-        </div>
-      )}
-
       <div className="mt-5 flex flex-wrap items-center gap-3">
-        <button
-          type="button"
-          onClick={() => setAbierta((v) => !v)}
-          className="text-sm font-semibold text-dorado-claro hover:underline"
-        >
-          {abierta ? "Leer menos" : "Leer más"}
+        <button type="button" onClick={onAbrir} className="text-sm font-semibold text-dorado-claro hover:underline">
+          Leer más
         </button>
         <a
           href={waLink(conNombre(contacto.mensajesWhatsApp.piedra, p.nombre))}
@@ -73,9 +78,109 @@ function Tarjeta({ p }: { p: Piedra }) {
   );
 }
 
+function PanelPiedra({ p, onCerrar }: { p: Piedra; onCerrar: () => void }) {
+  const relacionados = useMemo(
+    () => productos.filter((prod) => prod.piedra && normalizar(prod.piedra) === normalizar(p.nombre)),
+    [p.nombre]
+  );
+
+  useEffect(() => {
+    const alTeclear = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onCerrar();
+    };
+    document.addEventListener("keydown", alTeclear);
+    const overflowOriginal = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", alTeclear);
+      document.body.style.overflow = overflowOriginal;
+    };
+  }, [onCerrar]);
+
+  return createPortal(
+    <div className="fixed inset-0 z-[120] flex items-center justify-center p-4 sm:p-6 md:p-10" role="dialog" aria-modal="true" aria-label={p.nombre}>
+      <div aria-hidden className="absolute inset-0 animate-entrada bg-tinta/80 backdrop-blur-sm" onClick={onCerrar} />
+      <div className="animate-entrada relative flex max-h-full w-full max-w-lg flex-col overflow-hidden rounded-[28px] bg-tinta-suave text-crema shadow-2xl sm:max-h-[90vh] md:max-w-3xl md:flex-row">
+        <button
+          type="button"
+          onClick={onCerrar}
+          aria-label="Cerrar"
+          className="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-crema/40 bg-tinta/60 text-crema backdrop-blur-sm transition-colors hover:bg-tinta"
+        >
+          <IconoCerrar className="h-4 w-4" />
+        </button>
+
+        <div className="w-full shrink-0 p-6 md:w-[38%] md:p-8">
+          {p.foto ? (
+            <span className="relative block aspect-square overflow-hidden rounded-2xl">
+              <Foto src={p.foto} alt={p.nombre} className="h-full w-full" viva={false} degradado={false} />
+            </span>
+          ) : (
+            <div className="flex aspect-square items-center justify-center rounded-2xl bg-crema/5">
+              <Gema id={p.id} color={p.color} className="h-28 w-28" />
+            </div>
+          )}
+        </div>
+
+        <div className="sin-scrollbar overflow-y-auto p-6 pt-2 md:w-[62%] md:p-8">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-cobre-claro">{p.tipo}</p>
+          <h3 className="mt-2 font-display text-3xl md:text-4xl">{p.nombre}</h3>
+          <div className="mt-3">
+            <Chakras p={p} />
+          </div>
+
+          <div className="mt-5 space-y-3 text-[15px] leading-relaxed text-crema/80">
+            <p>
+              <span className="font-semibold text-crema">Energética. </span>
+              {p.energetica}
+            </p>
+            <p>
+              <span className="font-semibold text-crema">Emocional. </span>
+              {p.emocional}
+            </p>
+            <p>
+              <span className="font-semibold text-crema">Espiritual. </span>
+              {p.espiritual}
+            </p>
+            <p>
+              <span className="font-semibold text-crema">En una sesión con Diego. </span>
+              {p.armonizacion}
+            </p>
+            <p className="text-crema/70">{p.descripcion}</p>
+          </div>
+
+          <a
+            href={waLink(conNombre(contacto.mensajesWhatsApp.piedra, p.nombre))}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-cobre px-6 py-4 text-base font-semibold text-crema transition-colors hover:bg-cobre-oscuro md:w-auto"
+          >
+            <IconoWhatsApp className="h-5 w-5" /> Consultar por esta piedra
+          </a>
+
+          {relacionados.length > 0 && (
+            <div className="mt-8 border-t border-crema/10 pt-6">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-crema/45">
+                Piezas con {p.nombre.toLowerCase()} en el catálogo
+              </p>
+              <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                {relacionados.map((prod) => (
+                  <TarjetaProducto key={prod.id} p={prod} />
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>,
+    document.body
+  );
+}
+
 export default function GuiaPiedras() {
   const [busqueda, setBusqueda] = useState("");
   const [visibles, setVisibles] = useState(PASO);
+  const [abierta, setAbierta] = useState<Piedra | null>(null);
 
   const filtradas = useMemo(() => {
     const q = busqueda.trim().toLowerCase();
@@ -104,7 +209,7 @@ export default function GuiaPiedras() {
 
       <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {filtradas.slice(0, visibles).map((p) => (
-          <Tarjeta key={p.id} p={p} />
+          <Tarjeta key={p.id} p={p} onAbrir={() => setAbierta(p)} />
         ))}
       </ul>
 
@@ -123,6 +228,8 @@ export default function GuiaPiedras() {
           Mostrar más piedras ({filtradas.length - visibles})
         </button>
       )}
+
+      {abierta && <PanelPiedra p={abierta} onCerrar={() => setAbierta(null)} />}
     </div>
   );
 }

@@ -29,6 +29,8 @@ export type Piedra = {
   armonizacion: string;
   /** Descripción larga, para cuando se expande la tarjeta. */
   descripcion: string;
+  /** Foto real de la piedra (opcional) — si no hay, se usa el dibujo de gema. */
+  foto?: string;
 };
 
 /** Colores de referencia por chakra (para las etiquetas). */
