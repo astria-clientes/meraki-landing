@@ -79,6 +79,7 @@ function Tarjeta({ p, onAbrir }: { p: Piedra; onAbrir: () => void }) {
 }
 
 function PanelPiedra({ p, onCerrar }: { p: Piedra; onCerrar: () => void }) {
+  const [verMas, setVerMas] = useState(false);
   const relacionados = useMemo(
     () => productos.filter((prod) => prod.piedra && normalizar(prod.piedra) === normalizar(p.nombre)),
     [p.nombre]
@@ -129,37 +130,19 @@ function PanelPiedra({ p, onCerrar }: { p: Piedra; onCerrar: () => void }) {
             <Chakras p={p} />
           </div>
 
-          <div className="mt-5 space-y-3 text-[15px] leading-relaxed text-crema/80">
-            <p>
-              <span className="font-semibold text-crema">Energética. </span>
-              {p.energetica}
-            </p>
-            <p>
-              <span className="font-semibold text-crema">Emocional. </span>
-              {p.emocional}
-            </p>
-            <p>
-              <span className="font-semibold text-crema">Espiritual. </span>
-              {p.espiritual}
-            </p>
-            <p>
-              <span className="font-semibold text-crema">En una sesión con Diego. </span>
-              {p.armonizacion}
-            </p>
-            <p className="text-crema/70">{p.descripcion}</p>
-          </div>
+          <p className="mt-4 text-[15px] leading-relaxed text-crema/85">{p.energetica}</p>
 
           <a
             href={waLink(conNombre(contacto.mensajesWhatsApp.piedra, p.nombre))}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-cobre px-6 py-4 text-base font-semibold text-crema transition-colors hover:bg-cobre-oscuro md:w-auto"
+            className="mt-5 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-cobre px-6 py-4 text-base font-semibold text-crema transition-colors hover:bg-cobre-oscuro md:w-auto"
           >
             <IconoWhatsApp className="h-5 w-5" /> Consultar por esta piedra
           </a>
 
           {relacionados.length > 0 && (
-            <div className="mt-8 border-t border-crema/10 pt-6">
+            <div className="mt-7 border-t border-crema/10 pt-6">
               <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-crema/45">
                 Piezas con {p.nombre.toLowerCase()} en el catálogo
               </p>
@@ -170,6 +153,34 @@ function PanelPiedra({ p, onCerrar }: { p: Piedra; onCerrar: () => void }) {
               </ul>
             </div>
           )}
+
+          <div className={`${relacionados.length > 0 ? "mt-6" : "mt-7"} border-t border-crema/10 pt-5`}>
+            <button
+              type="button"
+              onClick={() => setVerMas((v) => !v)}
+              aria-expanded={verMas}
+              className="text-sm font-semibold text-dorado-claro hover:underline"
+            >
+              {verMas ? "Mostrar menos" : "Conocé esta piedra en profundidad"}
+            </button>
+            {verMas && (
+              <div className="mt-4 space-y-3 text-[15px] leading-relaxed text-crema/80">
+                <p>
+                  <span className="font-semibold text-crema">Emocional. </span>
+                  {p.emocional}
+                </p>
+                <p>
+                  <span className="font-semibold text-crema">Espiritual. </span>
+                  {p.espiritual}
+                </p>
+                <p>
+                  <span className="font-semibold text-crema">En una sesión con Diego. </span>
+                  {p.armonizacion}
+                </p>
+                <p className="text-crema/70">{p.descripcion}</p>
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </div>,
