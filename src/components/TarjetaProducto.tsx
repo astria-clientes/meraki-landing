@@ -133,7 +133,10 @@ export default function TarjetaProducto({ p }: { p: Producto }) {
                   {p.piedra && <span className="text-crema/60"> · {p.piedra}</span>}
                 </p>
                 <h3 className="mt-2 font-display text-2xl md:text-4xl">{p.nombre}</h3>
-                <p className="mt-4 text-sm leading-relaxed text-crema/70 md:text-base">
+                {p.detalle && (
+                  <p className="mt-4 text-sm leading-relaxed text-crema/80 md:text-base">{p.detalle}</p>
+                )}
+                <p className="mt-4 text-sm leading-relaxed text-crema/60 md:text-base">
                   Pieza sin precio online: consultá disponibilidad, valor y envío por WhatsApp.
                 </p>
                 <a

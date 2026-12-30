@@ -2,13 +2,20 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { Campo, CampoImagen, ListaObjetos, Select, Texto } from "./Campos";
+import { Campo, CampoImagen, ListaObjetos, Parrafo, Select, Texto } from "./Campos";
 import { Seccion } from "./Seccion";
 import { TablaLista, VistaEdicion } from "./Tabla";
 
 type Categoria = "dijes" | "collares" | "accesorios";
 type CategoriaItem = { id: Categoria; nombre: string };
-type Producto = { id: string; nombre: string; categoria: Categoria; piedra?: string; imagenes: string[] };
+type Producto = {
+  id: string;
+  nombre: string;
+  categoria: Categoria;
+  piedra?: string;
+  detalle?: string;
+  imagenes: string[];
+};
 type Productos = { categorias: CategoriaItem[]; productos: Producto[] };
 
 function CampoImagenes({ value, onChange }: { value: string[]; onChange: (v: string[]) => void }) {
@@ -90,6 +97,12 @@ export default function ProductosForm() {
                   onChange={(v) => actualizarProducto(editando!, { imagenes: v })}
                 />
               </Campo>
+              <Campo
+                label="Detalle de la pieza (opcional)"
+                ayuda="Se muestra al tocar la pieza en el catálogo, junto a las fotos. Ej: tamaño, material, significado de la piedra."
+              >
+                <Parrafo value={producto.detalle ?? ""} onChange={(v) => actualizarProducto(editando!, { detalle: v })} />
+              </Campo>
               <Campo label="Id interno" ayuda="Solo se usa internamente, no se ve en la página. Sin espacios.">
                 <Texto value={producto.id} onChange={(v) => actualizarProducto(editando!, { id: v })} />
               </Campo>
@@ -105,7 +118,7 @@ export default function ProductosForm() {
               items={d.productos}
               etiquetaNuevo="+ Nueva pieza"
               onNuevo={() => {
-                const nuevo: Producto = { id: "", nombre: "", categoria: "dijes", piedra: "", imagenes: [] };
+                const nuevo: Producto = { id: "", nombre: "", categoria: "dijes", piedra: "", detalle: "", imagenes: [] };
                 set({ ...d, productos: [...d.productos, nuevo] });
                 setEditando(d.productos.length);
               }}

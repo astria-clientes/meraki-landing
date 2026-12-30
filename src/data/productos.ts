@@ -17,6 +17,7 @@ export type Producto = {
   nombre: string;
   categoria: Categoria;
   piedra?: string;
+  detalle?: string;
   imagenes: string[];
 };
 
