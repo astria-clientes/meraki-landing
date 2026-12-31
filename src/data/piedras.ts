@@ -60,7 +60,7 @@ export const piedras: Piedra[] = [
     espiritual: `Puente hacia intuición, protección en meditación profunda.`,
     armonizacion: `Colocar 2 puntas alrededor del cuenco tibetano corona. Su resonancia purifica el campo antes del sonido. Ideal para cerrar sesión.`,
     descripcion: `La Amatista es la piedra de la alquimia espiritual por excelencia. De la familia del cuarzo, su violeta profundo nace del hierro irradiado por millones de años en geodas volcánicas. En la tradición holística se considera la guardiana del silencio interior. No es una piedra estimulante, sino aquietante: invita al sistema nervioso a bajar de frecuencia para que el sonido del cuenco pueda penetrar sin resistencia. Trabaja profundamente sobre el chakra corona y tercer ojo, abriendo claridad sin sobreexcitar. Se dice que ayuda a transmutar hábitos repetitivos y a sostener decisiones sobrias. En terapias de sonido se usa como piedra de cierre: después de una inmersión intensa con gongs, una amatista sobre el entrecejo ayuda a integrar la experiencia, anclando la visión sin perder tierra. Su energía es fría, envolvente y digna. No sustituye tratamiento médico, es símbolo ancestral de templanza y lucidez. Se limpia con humo de copal, nunca con sal directa prolongada que opaque su brillo.`,
-    foto: "/piedras/amatista.jpg",
+    foto: "/piedras/amatista.png",
   },
   {
     id: "ametrino",
@@ -74,7 +74,7 @@ export const piedras: Piedra[] = [
     espiritual: `Alinea voluntad con propósito superior, sin fuga espiritual.`,
     armonizacion: `Perfecto entre cuenco plexo y corona para equilibrar hemisferios. Vibra con intervalos de quinta.`,
     descripcion: `El Ametrino es una rareza natural donde amatista y citrino coexisten en el mismo cristal, solo encontrado en Anahí, Bolivia. Esta fusión lo convierte en maestro de la integración. En la mirada holística simboliza el fin de la dicotomía mente-materia: no tienes que elegir entre espiritualidad y acción. Su parte violeta conecta con la visión, la dorada con la ejecución. Emocionalmente se le atribuye la capacidad de cortar la rumiación de 'sí pero no', dando un centro de decisión calmo. Para armonización sonora se coloca en la línea media del cuerpo, entre el cuenco amarillo y el violeta, creando un puente de resonancia. Al tocar el gong, su bicolor parece amplificar armónicos superiores e inferiores a la vez. Es ideal para meditaciones de propósito y para quienes sienten que sus ideas no bajan a tierra. Creencia ancestral de equilibrio, no diagnóstico clínico. Limpiar con sonido, no sol.`,
-    foto: "/piedras/ametrino.jpg",
+    foto: "/piedras/ametrino.png",
   },
   {
     id: "aguamarina",
@@ -88,7 +88,7 @@ export const piedras: Piedra[] = [
     espiritual: `Conecta con verdad compasiva, comunicación del alma.`,
     armonizacion: `Sostener en mano o sobre garganta mientras suena cuenco de nota G. Aclara el canto de mantras.`,
     descripcion: `Aguamarina, agua del mar capturada en berilo, fue talismán de navegantes. Su azul pálido casi transparente evoca lagunas calmas. En terapia holística se asocia al chakra garganta como liberadora de lo no dicho. No empuja a hablar más, sino a hablar más verdadero, con menos esfuerzo. Energéticamente se describe como refrescante, desinflamante del campo áurico sobrecargado. Emocionalmente ayuda a quienes se tragan emociones por evitar conflicto. En sonido, es una de las pocas piedras que se recomienda tener cerca de los cuencos de cristal de cuarzo afinados en garganta: su vibración parece hacer el timbre más cristalino y menos metálico. Se usa en meditaciones de perdón y en baños sonoros para personas con afonía tensional. Como toda gema sagrada, su valor es simbólico y ritual, no médico. Se recarga a la luz de la luna.`,
-    foto: "/piedras/aguamarina.jpg",
+    foto: "/piedras/aguamarina.png",
   },
   {
     id: "alejandrita",
@@ -102,7 +102,7 @@ export const piedras: Piedra[] = [
     espiritual: `Piedra de renacimiento y alegría inesperada.`,
     armonizacion: `Colocar cerca del gong sinfónico. Cambia de verde a púrpura según luz, amplifica overtones cambiantes.`,
     descripcion: `La Alejandrita es una de las gemas más raras del planeta, famosa por su cambio de color: verde esmeralda de día, rojo frambuesa de noche. Descubierta en los Urales y nombrada por Alejandro II. En el paradigma holístico es la piedra del alma camaleónica, no como máscara, sino como capacidad de revelar diferentes verdades según el ángulo de luz. Energéticamente se le atribuye el don de acompañar transiciones mayores sin perder centro. Emocionalmente suaviza el duelo de quien ya no es quien era. Espiritualmente se vincula al chakra corona como recordatorio de que la realidad es percepción. En armonización sonora es fascinante bajo luz cálida y fría: colocada al borde del gong, su cambio cromático acompaña el cambio tímbrico del instrumento. Se usa en meditaciones de renacimiento y celebración de la impermanencia. No es consejo médico, sino símbolo de metamorfosis consciente.`,
-    foto: "/piedras/alejandrita.jpg",
+    foto: "/piedras/alejandrita.png",
   },
   {
     id: "amazonita",
@@ -116,7 +116,7 @@ export const piedras: Piedra[] = [
     espiritual: `Valentía suave para vivir tu verdad sin pelear.`,
     armonizacion: `Ideal para salas de terapia con muchos cuencos. Colocar en las cuatro esquinas para sellar el espacio.`,
     descripcion: `Amazonita, piedra del Amazonas aunque no viene de allí, es feldespato verde-azulado con vetas blancas como espuma de río. Fue amuleto en el antiguo Egipto y en tribus mesoamericanas. En la tradición holística se la conoce como piedra del coraje amable. Su energía no es de ataque sino de filtro: se dice que disipa la niebla electromagnética y el exceso de información. Emocionalmente ayuda a quienes absorben emociones ajenas, enseñando a decir no sin culpa. Une garganta y corazón: lo que sientes encuentra palabra justa. En armonización sonora se usa para preparar el espacio antes de tocar, colocando cuatro piezas en las esquinas del mat, creando una rejilla de contención suave que hace que el sonido no se disperse ansioso. Su vibración se lleva bien con cuencos de corazón en nota F. Creencia ancestral de protección serena, no tratamiento. Limpieza con agua breve y secado inmediato.`,
-    foto: "/piedras/amazonita.jpg",
+    foto: "/piedras/amazonita.png",
   },
   {
     id: "ambar",
@@ -130,7 +130,7 @@ export const piedras: Piedra[] = [
     espiritual: `Memoria de la Tierra, conexión con linaje.`,
     armonizacion: `Frotar suavemente y colocar sobre plexo mientras suena cuenco de tono E. Libera fragancia sutil al calentarse.`,
     descripcion: `El Ámbar no es piedra sino resina de árboles de hace 30 a 90 millones de años, fosilizada y llena de tiempo. Al frotarlo se electriza y desprende aroma a bosque. En la mirada holística es la gema del sol atrapado, de la alegría que no necesita motivo. Energéticamente se describe como cálida, antiséptica del campo, ideal para lugares fríos o después de enfermedad larga. Emocionalmente se asocia a la superación de la nostalgia que paraliza, trayendo presente luminoso. Espiritualmente conecta con memoria ancestral benevolente, no kármica. En armonización sonora es único: al calentarse con las manos sobre el plexo, su carga electrostática parece hacer que el cuenco de latón vibre más tiempo. Se usa en meditaciones de niño interior y para cerrar ciclos de duelo. Es resina, así que no mojar con químicos ni exponer a calor extremo. Uso simbólico holístico, no médico.`,
-    foto: "/piedras/ambar.jpg",
+    foto: "/piedras/ambar.png",
   },
   {
     id: "aventurina-verde",
@@ -144,7 +144,7 @@ export const piedras: Piedra[] = [
     espiritual: `Corazón que se atreve de nuevo, con pies en tierra.`,
     armonizacion: `Rodear cuenco de corazón con 3 aventurinas en triángulo. Estabiliza ritmo cardíaco en baño sonoro.`,
     descripcion: `Aventurina Verde debe su brillo a inclusiones de fuchsita que centellean como rocío. Su nombre viene de 'a ventura', casualidad afortunada. En terapia holística es considerada la piedra de la suerte no azarosa sino merecida: aquella que llega cuando el corazón está disponible. Energéticamente aporta sensación de primavera interna, de deshielo. Emocionalmente se usa para quienes cerraron el corazón por traición, ayudando a distinguir entre ingenuidad y confianza inteligente. Espiritualmente es humilde: no promete iluminación, promete ganas de vivir el día. En armonización sonora se coloca en triángulo alrededor del cuenco del corazón, nota F, creando un pulso visual que acompaña el latido del sonido. Es muy usada en sesiones grupales para bajar competitividad y subir cooperación. Creencia ancestral de renovación afectiva, no sustituto de terapia psicológica.`,
-    foto: "/piedras/aventurina-verde.jpg",
+    foto: "/piedras/aventurina-verde.png",
   },
   {
     id: "aventurina-azul",
@@ -158,7 +158,7 @@ export const piedras: Piedra[] = [
     espiritual: `Visión tranquila, meditación sin esfuerzo.`,
     armonizacion: `Colocar sobre tercer ojo durante cuenco de nota A. Profundiza estados theta.`,
     descripcion: `La Aventurina Azul es menos conocida que su hermana verde, pero profundamente amada por meditadores. Su azul medianoche con chispas plateadas parece cielo estrellado. Se forma con inclusiones de dumortierita. En el enfoque holístico se la vincula a la autodisciplina amorosa: no la que castiga, sino la que sostiene. Energéticamente es fresca, nocturna, ideal para personas que viven en su cabeza. Emocionalmente suaviza la tendencia a sobreanalizar sentimientos. Espiritualmente invita a la meditación sin meta, al simple estar. En armonización sonora es excelente para meditaciones de yoga nidra con cuencos graves: colocada en el entrecejo, ayuda a que el sonido no despierte mente discursiva sino que arrulle. Se usa mucho en terapias para insomnio de origen mental. Limpieza con sonido y luz lunar, no solar intensa. Simbología ancestral, no consejo clínico.`,
-    foto: "/piedras/aventurina-azul.jpg",
+    foto: "/piedras/aventurina-azul.png",
   },
   {
     id: "azurita",
@@ -172,7 +172,7 @@ export const piedras: Piedra[] = [
     espiritual: `Ojo interno que ve sin juicio.`,
     armonizacion: `Usar solo brevemente con gong, es intensa. 2 minutos sobre tercer ojo durante pausa de silencio.`,
     descripcion: `Azurita es un azul casi sobrenatural, tan intenso que los antiguos la usaban como pigmento sagrado. Es carbonato de cobre, hermana de la malaquita, y a menudo nacen juntas. En la tradición holística es considerada la piedra del insight radical: no consuela, revela. Energéticamente se describe como penetrante, no para uso diario prolongado sino para momentos de búsqueda. Emocionalmente puede traer a la luz creencias escondidas, por lo que se recomienda usarla acompañada y con anclaje. Espiritualmente es tercer ojo puro: visión sin adorno. En armonización sonora se usa con muchísimo respeto: unos segundos sobre el entrecejo en el silencio entre dos toques de gong puede traer comprensión súbita. No se deja mucho tiempo, su cobre es sensible a la transpiración. Es una piedra maestra que pide madurez. No es herramienta médica, es símbolo de verdad interior. Guardar lejos de agua y sol directo.`,
-    foto: "/piedras/azurita.jpg",
+    foto: "/piedras/azurita.png",
   },
   {
     id: "calcita-naranja",
@@ -186,7 +186,7 @@ export const piedras: Piedra[] = [
     espiritual: `Placer como camino sagrado, no culpa.`,
     armonizacion: `Colocar sobre sacro mientras suenan cuencos naranja D. Ideal para danza sonora y desbloqueo pélvico.`,
     descripcion: `Calcita Naranja es como jugo de amanecer solidificado. De la familia de las calcitas, es blanda, cerosa al tacto, y vibra rápido. En el paradigma holístico se asocia al segundo chakra, centro de creatividad, sexualidad y agua. Su energía es expansiva, optimista, casi infantil. Emocionalmente ayuda a quienes perdieron ganas de crear por crítica o perfeccionismo. Se dice que devuelve permiso para disfrutar. Espiritualmente honra el cuerpo como templo, no como obstáculo. En armonización sonora se usa en el suelo pélvico, bajo manta, mientras se tocan cuencos de nota D en ritmo lento y envolvente. Muchas terapeutas la usan en círculos de mujeres para reconciliar placer y espiritualidad. Es frágil, se raya fácil y no tolera agua. Su enseñanza es ligereza. Uso ritual ancestral, no indicación médica.`,
-    foto: "/piedras/calcita-naranja.jpg",
+    foto: "/piedras/calcita-naranja.png",
   },
   {
     id: "calcita-azul",
@@ -200,7 +200,7 @@ export const piedras: Piedra[] = [
     espiritual: `Escucha profunda, voz que no necesita gritar.`,
     armonizacion: `Excelente para terapeutas de sonido: tenerla en garganta entre sesiones limpia la voz.`,
     descripcion: `Calcita Azul es una de las piedras más etéreas, azul cielo lechoso, translúcida. Es extremadamente suave, casi tiza preciosa. En la mirada holística es la piedra del descanso de la garganta: para quienes hablan mucho, enseñan, cantan o contienen. Energéticamente se siente como compresa fría de luz. Emocionalmente baja el miedo a ser malinterpretado, permitiendo pausas. Espiritualmente enseña que la comunicación más potente es la que deja espacio. En armonización sonora es aliada del terapeuta: después de horas de cantar mantras y guiar, sostener una calcita azul sobre garganta mientras suena un cuenco pequeño de cristal en G limpia la fatiga vocal áurica. Se usa en meditaciones de escucha. Es muy soluble, nunca sumergir en agua. Simbología holística de serenidad comunicativa, no tratamiento fonoaudiológico.`,
-    foto: "/piedras/calcita-azul.jpg",
+    foto: "/piedras/calcita-azul.png",
   },
   {
     id: "cornalina",
@@ -214,7 +214,7 @@ export const piedras: Piedra[] = [
     espiritual: `Acción inspirada, no acción ansiosa.`,
     armonizacion: `Golpear suavemente cuenco raíz y colocar cornalina en manos para activar ritmo. Ideal para tambores.`,
     descripcion: `Cornalina es cuarzo naranja rojizo, pulido por ríos desde la antigüedad. Fue sello de faraones y talismán de guerreros que necesitaban valor sin crueldad. En la tradición holística es la piedra del hacer con corazón. Su energía es cálida, ligeramente picante, como jengibre energético. Emocionalmente combate la postergación por miedo a no ser suficiente. Se le atribuye la capacidad de reconectar con el deseo genuino versus el deber. Espiritualmente enciende sacro, el horno creativo. En armonización sonora va de la mano con tambor chamánico y cuencos graves de nota C: sostener dos cornalinas mientras se toca tambor a 60 bpm reaviva pulso vital. Se usa en rituales de inicio de proyectos y fertilidad creativa. Lavar breve y cargar al sol de mañana. Creencia ancestral de vitalidad, no consejo médico.`,
-    foto: "/piedras/cornalina.jpg",
+    foto: "/piedras/cornalina.png",
   },
   {
     id: "crisocola",
@@ -228,7 +228,7 @@ export const piedras: Piedra[] = [
     espiritual: `Comunicación que nutre, no que hiere.`,
     armonizacion: `Colocar sobre corazón y garganta con cuencos de agua. Su sonido se vuelve maternal.`,
     descripcion: `Crisocola es turquesa terroso, verde-azul con matriz marrón, como tierra después de lluvia. Es silicato de cobre, hermana suave de azurita y malaquita. En el paradigma holístico es la piedra de la diosa que escucha. Su energía es femenina madura, no ingenua: contiene sin ahogar. Emocionalmente se usa para sanar historias donde hablar trajo castigo, especialmente en linaje femenino. Se dice que enseña a comunicar límites con dulzura firme. Espiritualmente une corazón y garganta en coherencia. En armonización sonora es maravillosa en baños sonoros femeninos: colocada sobre pecho mientras suenan cuencos de corazón y garganta en intervalo de cuarta, crea sensación de ser arrullado. Ideal para cerrar sesiones intensas. Es porosa, no mojar. Simbología ancestral de escucha compasiva, no terapia clínica.`,
-    foto: "/piedras/crisocola.jpg",
+    foto: "/piedras/crisocola.png",
   },
   {
     id: "crisoprasa",
@@ -242,7 +242,7 @@ export const piedras: Piedra[] = [
     espiritual: `Inocencia recuperada, no ingenuidad.`,
     armonizacion: `Sostener en corazón durante gong de corazón. Su verde amplifica armónicos del amor compasivo.`,
     descripcion: `Crisoprasa es calcedonia verde manzana por níquel, color de pradera tras lluvia. Fue amada por Alejandro Magno. En la mirada holística es piedra de la gracia del perdón inteligente. No borra memoria, suelta veneno. Energéticamente se siente como brisa fresca en pecho apretado. Emocionalmente trabaja celos, envidia y comparación, devolviendo singularidad. Espiritualmente invita a ver lo bueno sin negar lo oscuro. En armonización sonora se usa en el centro del pecho durante toque largo de gong en FA sostenido; muchos reportan sensación de pecho que se expande y lágrima liberadora sin tristeza. Ideal para meditaciones de gratitud. Se limpia con agua breve y se carga con intención. Uso simbólico holístico, no consejo médico.`,
-    foto: "/piedras/crisoprasa.jpg",
+    foto: "/piedras/crisoprasa.png",
   },
   {
     id: "citrino",
@@ -256,7 +256,7 @@ export const piedras: Piedra[] = [
     espiritual: `Manifestación con ética, abundancia compartida.`,
     armonizacion: `Colocar sobre plexo con cuenco E amarillo. Potencia afirmaciones cantadas.`,
     descripcion: `Citrino natural es cuarzo amarillo pálido por hierro, raro; mucho del mercado es amatista horneada. El natural es suave, no naranja intenso. En tradición holística es mercader iluminado: enseña a recibir sin culpa y a dar sin vaciarse. Energéticamente es cálido, chispeante, como limonada al sol. Emocionalmente combate la sensación de impotencia aprendida, especialmente en temas de dinero y poder personal. Espiritualmente vincula plexo solar con alegría, no con dominio. En armonización sonora se coloca sobre el ombligo mientras suena cuenco de plexo en MI, y se cantan afirmaciones en tono mayor. Su brillo parece hacer que el cuenco suene más largo. Se limpia con humo, el sol fuerte puede decolorarlo. Creencia ancestral de prosperidad consciente, no garantía financiera.`,
-    foto: "/piedras/citrino.jpg",
+    foto: "/piedras/citrino.png",
   },
   {
     id: "charoita",
@@ -270,7 +270,7 @@ export const piedras: Piedra[] = [
     espiritual: `Visión de alma, servicio sin sacrificio.`,
     armonizacion: `Usar en corona con gong violeta. Profundiza viajes sonoros chamánicos.`,
     descripcion: `Charoita solo existe en Siberia, violeta con vetas negras y blancas como tormenta lila. Descubierta hace poco, es piedra nueva para la humanidad. En paradigma holístico es la piedra del transmutador: quien atraviesa noche oscura para traer medicina. Energéticamente intensa, no para principiantes dispersos, sino para buscadores que ya hacen trabajo interior. Emocionalmente ayuda a dar contexto a sufrimiento que parecía sin sentido, encontrando hilo. Espiritualmente conecta corona y tercer ojo para recibir guía sin inflar ego. En armonización sonora es aliada de viajes con gong y cuencos oscuros: colocada en corona durante 11 minutos de gong continuo, facilita visiones arquetípicas sin perder testigo. Se usa en ceremonias de cierre de linaje. Muy sensible a golpes. Simbología ancestral moderna, no diagnóstico.`,
-    foto: "/piedras/charoita.jpg",
+    foto: "/piedras/charoita.png",
   },
   {
     id: "cuarzo-rosa",
@@ -284,7 +284,7 @@ export const piedras: Piedra[] = [
     espiritual: `Amor incondicional empieza en uno, sin narcisismo.`,
     armonizacion: `Piedra base de todo baño sonoro de corazón. Rodear cuenco con cuarzos rosas crea nido acústico.`,
     descripcion: `Cuarzo Rosa es cuarzo rosado por trazas de titanio, translúcido lechoso, el más amado del mundo. En terapia holística es piedra del amor que no pide nada a cambio. Su energía no es romántica eufórica, es maternal, constante. Emocionalmente enseña a tratarse como tratarías a un ser querido en dolor. Disuelve coraza de dureza por miedo a ser herido. Espiritualmente es corazón que incluye todo, sin bypass. En armonización sonora es imprescindible: cualquier set de cuencos de corazón en F suena más cálido si hay cuarzos rosas alrededor. Se coloca sobre pecho, en manos, o en círculo alrededor de participantes. Ideal para meditaciones de auto-perdón y para niños. Se limpia con agua de rosas o sonido, no sol prolongado. Creencia ancestral de ternura, no reemplaza acompañamiento terapéutico.`,
-    foto: "/piedras/cuarzo-rosa.jpg",
+    foto: "/piedras/cuarzo-rosa.png",
   },
   {
     id: "cuarzo-cristal",
@@ -298,7 +298,7 @@ export const piedras: Piedra[] = [
     espiritual: `Canal limpio, luz sin color, maestro de maestros.`,
     armonizacion: `Base de todo set: coloca punta hacia cuenco para amplificar. Limpia otros cristales con su sonido.`,
     descripcion: `Cuarzo Cristal o cristal de roca es sílice puro, el ADN mineral de la Tierra. Transparente, con arcoíris internos. En mirada holística es amplificador y memoria: guarda intención y multiplica sonido. Energéticamente neutro, toma la frecuencia que le das, por eso se usa para programar. Emocionalmente aporta objetividad amorosa, ver sin proyección. Espiritualmente es corona abierta: luz blanca. En armonización sonora es herramienta esencial: una punta generadora apuntando al cuenco aumenta sustain y claridad de armónicos. Se usa para limpiar energéticamente otras piedras: se hace sonar cuenco de cristal sobre ellos. Es el comodín que armoniza todo set. Se puede usar siempre, en cualquier chakra. Su único cuidado es intención clara, porque amplifica todo, también confusión. Limpieza con agua, sonido y luz lunar. Símbolo ancestral de pureza, no dispositivo médico.`,
-    foto: "/piedras/cuarzo-cristal.jpg",
+    foto: "/piedras/cuarzo-cristal.png",
   },
   {
     id: "cuarzo-ahumado",
@@ -312,7 +312,7 @@ export const piedras: Piedra[] = [
     espiritual: `Raíz iluminada, presencia encarnada.`,
     armonizacion: `Colocar en pies o raíz durante gong grave. Evita mareo en baños sonoros intensos.`,
     descripcion: `Cuarzo Ahumado es cuarzo gris-marrón translúcido, ahumado por irradiación natural. Parece humo atrapado en hielo. En tradición holística es el guardián del aterrizaje: después de volar alto en meditación, ayuda a volver al cuerpo sin choque. Energéticamente absorbe exceso de carga electromagnética y pensamiento circular. Emocionalmente sostiene en duelos y cambios bruscos, dando sensación de 'tengo piso'. Espiritualmente enseña que espiritualidad sin cuerpo es disociación. En armonización sonora es indispensable en sesiones intensas de gong: colocar dos ahumados en los pies evita la sensación de flotar ansioso y permite que la vibración baje a piernas. Ideal para personas muy mentales. Se limpia enterrando brevemente en tierra seca o con humo. Uso simbólico de enraizamiento, no tratamiento para ansiedad clínica.`,
-    foto: "/piedras/cuarzo-ahumado.jpg",
+    foto: "/piedras/cuarzo-ahumado.png",
   },
   {
     id: "cuarzo-rutilado",
@@ -326,7 +326,7 @@ export const piedras: Piedra[] = [
     espiritual: `Pensamiento iluminado, inspiración que aterriza.`,
     armonizacion: `Colocar cerca de cuenco dorado. Sus rutilos vibran con frecuencias altas del gong.`,
     descripcion: `Cuarzo Rutilado contiene agujas doradas o rojizas de rutilo, como rayos de sol capturados. Cada pieza es única, como universo estrellado. En paradigma holístico es piedra del puente: conecta corona que recibe idea con plexo que la ejecuta. Energéticamente electriza sin sobreexcitar, da impulso. Emocionalmente ayuda a quienes tienen muchas ideas y poca concreción, por miedo a brillar. Se le atribuye acelerar sincronicidades. Espiritualmente es canal de luz dorada, pensamiento inspirado. En armonización sonora se coloca apuntando del tercer ojo al plexo mientras suena gong de frecuencia solar 126.22 Hz. Sus agujas parecen conducir sonido. Se usa en meditaciones de propósito y creatividad. Limpieza con sonido, evitar golpes. Creencia ancestral de iluminación activa, no garantía de éxito.`,
-    foto: "/piedras/cuarzo-rutilado.jpg",
+    foto: "/piedras/cuarzo-rutilado.png",
   },
   {
     id: "cuarzo-turmalinado",
@@ -340,7 +340,7 @@ export const piedras: Piedra[] = [
     espiritual: `Luz y sombra integradas, no negadas.`,
     armonizacion: `Colocar entre terapeuta y grupo, filtra campo. Ideal para espacios con mucha carga.`,
     descripcion: `Cuarzo Turmalinado es cristal transparente atravesado por bastoncillos negros de turmalina, como escritura antigua. En mirada holística es guardián que no aísla: protege distinguiendo qué es tuyo y qué no. Energéticamente se describe como escudo inteligente que deja pasar amor pero no drenaje. Emocionalmente útil para empáticos que absorben estados ajenos. Espiritualmente enseña integración de sombra: luz no niega oscuridad, la incluye. En armonización sonora se coloca en el centro del círculo o entre el gong y los participantes sensibles, creando filtro acústico-energético. El cuenco suena igual, pero el campo se siente más limpio. Muy usado por terapeutas que hacen muchas sesiones seguidas. Se limpia con sonido y humo de palo santo. Símbolo de protección consciente, no dispositivo médico.`,
-    foto: "/piedras/cuarzo-turmalinado.jpg",
+    foto: "/piedras/cuarzo-turmalinado.png",
   },
   {
     id: "diamante-herkimer",
@@ -354,7 +354,7 @@ export const piedras: Piedra[] = [
     espiritual: `Conexión estelar, recuerdo de origen luminoso.`,
     armonizacion: `Colocar sobre corona con cuenco de cristal de cuarzo 4096 Hz. Potencia tono puro.`,
     descripcion: `Diamante Herkimer no es diamante sino cuarzo de doble terminación extra claro, solo de Herkimer, NY. Brilla como gota de agua perfecta. En tradición holística es considerado el cuarzo más elevado vibracionalmente, pequeño pero potente. Energéticamente se siente como chispa eléctrica limpia, rápida. Emocionalmente ayuda a salir de bucle mental al elevar punto de vista, sin negar emoción. Espiritualmente se vincula a recuerdos de claridad pre-encarnación y a sueños lúcidos. En armonización sonora es joya: colocar uno sobre corona mientras suena cuenco de cristal ultra agudo o diapasón de 4096 Hz genera sensación de apertura en la coronilla, como si el sonido entrara por arriba. Se usa en meditaciones de propósito de alma y para programar rejillas. Frágil en puntas dobles. Limpieza solo con sonido. Creencia ancestral de luz estelar, no consejo clínico.`,
-    foto: "/piedras/diamante-herkimer.jpg",
+    foto: "/piedras/diamante-herkimer.png",
   },
   {
     id: "espinela",
@@ -368,7 +368,7 @@ export const piedras: Piedra[] = [
     espiritual: `Coraje del corazón, no del ego.`,
     armonizacion: `Colocar sobre raíz con tambor lento. Su rojo profundo resuena con cuencos graves.`,
     descripcion: `Espinela es gema histórica confundida con rubí por siglos, en coronas reales. Puede ser roja, negra, azul. La roja es fuego sereno. En paradigma holístico es piedra de la vitalidad refinada: no es explosión, es fuego constante. Energéticamente revitaliza sin sobrecalentar, ideal para convalecencia. Emocionalmente ayuda a recuperar ganas después de burnout, sin forzar. Espiritualmente enseña que pasión y paz pueden coexistir. En armonización sonora se usa sobre primer chakra con cuenco de nota C grave y tambor a 50 bpm, para devolver pulso vital. Se dice que su vibración hace que el sonido se sienta en huesos, no solo oídos. Se limpia con agua breve y se carga con intención. Uso ritual de revitalización, no tratamiento médico.`,
-    foto: "/piedras/espinela.jpg",
+    foto: "/piedras/espinela.png",
   },
   {
     id: "fluorita",
@@ -382,7 +382,7 @@ export const piedras: Piedra[] = [
     espiritual: `Discernimiento, estructura para intuición.`,
     armonizacion: `Colocar en mesa de trabajo del terapeuta, entre cuencos desordenados. Aclara mezclas sonoras.`,
     descripcion: `Fluorita es cubo perfecto, arcoíris en capas, violeta verde transparente. Fluorece bajo UV. En mirada holística es la bibliotecaria del alma: ordena. Energéticamente se describe como aspiradora de niebla mental, ideal para espacios con muchas ondas. Emocionalmente ayuda a quienes empiezan 10 cosas y no terminan, por saturación. Espiritualmente da estructura a la intuición para que no sea caos. En armonización sonora es herramienta del terapeuta: tener una fluorita octaédrica en el altar de instrumentos ayuda a que la sesión no se vuelva ruido sin hilo. Se coloca entre cuencos para distinguir cada timbre. Muy usada antes de estudiar o canalizar. Es blanda y tóxica si se ingiere, solo uso externo. Limpiar con sonido, no agua prolongada. Símbolo ancestral de claridad mental, no diagnóstico.`,
-    foto: "/piedras/fluorita.jpg",
+    foto: "/piedras/fluorita.png",
   },
   {
     id: "granate-almandino",
@@ -396,7 +396,7 @@ export const piedras: Piedra[] = [
     espiritual: `Encarnación elegida, no condena.`,
     armonizacion: `Colocar en raíz con gong de viento. Su peso ancla vibración profunda.`,
     descripcion: `Granate Almandino es rojo vino profundo, granate clásico, usado desde la Edad de Bronce. En tradición holística es piedra del compromiso con la tierra. No es chispa pasajera, es lealtad. Energéticamente calienta base de columna, pies y piernas, sensación de tener raíces. Emocionalmente sostiene en momentos de querer rendirse, recordando por qué empezaste. Espiritualmente honra el cuerpo como aliado. En armonización sonora se coloca sobre pubis o en pies durante gong grave y prolongado, para que la vibración no se quede solo en cabeza. Ideal para meditaciones de pertenencia y para quienes se sienten extranjeros en su propia vida. Se limpia con agua y se carga al sol suave. Creencia ancestral de vitalidad encarnada, no sustituto médico.`,
-    foto: "/piedras/granate-almandino.jpg",
+    foto: "/piedras/granate-almandino.png",
   },
   {
     id: "granate-rodolita",
@@ -410,7 +410,7 @@ export const piedras: Piedra[] = [
     espiritual: `Amor que incluye muerte y renacimiento.`,
     armonizacion: `Colocar sobre corazón con cuenco rosa y gong corazón. Abre canto de mantras de amor.`,
     descripcion: `Rodolita es granate rosa frambuesa, más luminoso que almandino, mezcla de piropo y almandino. En paradigma holístico es el granate del corazón que se atreve. Mientras almandino enraíza, rodolita eleva amor sin despegar. Energéticamente se siente como vino rosado caliente en pecho frío. Emocionalmente ayuda a quienes aman con freno de mano puesto por trauma. Se le atribuye abrir capacidad de recibir amor sin sospecha. Espiritualmente une corazón y corona: amor humano como camino a lo divino. En armonización sonora se usa sobre corazón con cuenco de nota F y gong de Venus 221.23 Hz, facilitando canto espontáneo de mantras de amor. Ideal para círculos de pareja consciente y autoamor. Se limpia con agua de luna. Uso simbólico de amor valiente, no terapia de pareja.`,
-    foto: "/piedras/granate-rodolita.jpg",
+    foto: "/piedras/granate-rodolita.png",
   },
   {
     id: "hematita",
@@ -424,7 +424,7 @@ export const piedras: Piedra[] = [
     espiritual: `Presencia, aquí y ahora, sin fuga.`,
     armonizacion: `Colocar en pies durante baño sonoro intenso, evita mareo. Su peso es ancla física.`,
     descripcion: `Hematita es hierro, negra plateada espejada, deja raya roja sangre. Su nombre viene de sangre. En mirada holística es la piedra del aterrizaje de emergencia. No es sutil, es contundente: baja. Energéticamente muy densa, se siente como manta pesada que contiene. Emocionalmente útil en ataques de pánico o disociación leve, devolviendo sensación de cuerpo. Espiritualmente enseña encarnación sin adornos. En armonización sonora es salvavidas: en sesiones con gongs muy intensos, tener hematitas en manos y pies evita que personas sensibles se desregulen. No se usa mucho tiempo seguido porque puede hacer sentir pesadez. Se limpia con humo, no agua (se oxida). Es piedra de presencia radical. Simbología ancestral de enraizamiento, no intervención médica.`,
-    foto: "/piedras/hematita.jpg",
+    foto: "/piedras/hematita.png",
   },
   {
     id: "howlita",
@@ -438,7 +438,7 @@ export const piedras: Piedra[] = [
     espiritual: `Silencio que enseña, pausa sagrada.`,
     armonizacion: `Colocar en mesita de noche después de baño sonoro para integrar sueños.`,
     descripcion: `Howlita es blanca con vetas grises, porosa, a menudo teñida de azul para imitar turquesa. Natural es blanca calma. En tradición holística es piedra de la pausa consciente. Energéticamente se siente como tiza que absorbe gritos internos. Emocionalmente ayuda a quienes se hablan muy duro, bajando volumen del juez interno. Se le atribuye favorecer sueño profundo y memoria de sueños. Espiritualmente enseña que no todo debe resolverse ahora. En armonización sonora no se usa durante el sonido, sino después: colocar bajo almohada tras baño sonoro ayuda a que la integración no se pierda en insomnio mental. Ideal para personas con mente rumiadora nocturna. Se limpia con humo, no agua prolongada por porosidad. Creencia ancestral de paciencia, no sedante.`,
-    foto: "/piedras/howlita.jpg",
+    foto: "/piedras/howlita.png",
   },
   {
     id: "iolita",
@@ -452,7 +452,7 @@ export const piedras: Piedra[] = [
     espiritual: `Visión de camino, no de destino.`,
     armonizacion: `Colocar sobre frente con cuenco índigo A. Ideal para viajes sonoros de búsqueda de propósito.`,
     descripcion: `Iolita, piedra de los vikingos que usaban como brújula polar, es azul violeta que cambia según ángulo. Es pleocroica. En paradigma holístico es la piedra de la orientación cuando todo es niebla. No da mapa, da brújula: confía en tu norte. Energéticamente aclara tercer ojo sin sobreestimular, más suave que azurita. Emocionalmente ayuda a soltar dependencia de opiniones ajenas para decidir. Espiritualmente se vincula al viaje del héroe, al llamado. En armonización sonora se usa en frente durante gong de búsqueda, con cuenco de nota LA en 220 Hz, para meditaciones de propósito y toma de decisión. Facilita visiones de camino sin prometer final feliz, solo verdadero. Se limpia con agua breve y luna. Simbología de guía interna, no consejo vocacional profesional.`,
-    foto: "/piedras/iolita.jpg",
+    foto: "/piedras/iolita.png",
   },
   {
     id: "jade-nefrita",
@@ -466,7 +466,7 @@ export const piedras: Piedra[] = [
     espiritual: `Sabiduría de anciano en cuerpo joven.`,
     armonizacion: `Colocar sobre corazón y riñones con cuencos graves. Su densidad suaviza gong.`,
     descripcion: `Jade Nefrita es el jade original chino, verde oliva a verde profundo, ceroso y tenaz. Más que gema, es piedra cultural de 7000 años. En mirada holística es corazón maduro: no enamoramiento, amor cultivado. Energéticamente se siente como abrazo de abuela sabia, protector sin sofocar. Emocionalmente aporta estabilidad en relaciones largas, paciencia. Se asocia tradicionalmente a riñones y a energía vital Jing. Espiritualmente enseña valor de lo simple y duradero. En armonización sonora se coloca sobre corazón y zona lumbar con cuencos de nota C y F graves, generando sensación de contención profunda. Ideal para baños sonoros de sanación ancestral y para terapeutas que quieren prosperidad ética. Se limpia con agua y se carga en tierra. Creencia ancestral de longevidad y rectitud, no diagnóstico médico.`,
-    foto: "/piedras/jade-nefrita.jpg",
+    foto: "/piedras/jade-nefrita.png",
   },
   {
     id: "jadeita",
@@ -480,7 +480,7 @@ export const piedras: Piedra[] = [
     espiritual: `Pureza de intención, acción justa.`,
     armonizacion: `Usar con cuencos de jade o cristal verde. Eleva tono del corazón.`,
     descripcion: `Jadeita es el jade más valorado, verde esmeralda traslúcido, a veces lavanda. Muy dura y luminosa. En tradición holística es jade del corazón despierto y discernido. Si nefrita es abuela, jadeita es reina justa. Energéticamente aporta filtro fino: ayuda a distinguir amor de apego y compasión de lástima. Emocionalmente trabaja la comparación constante y la necesidad de ser elegido. Espiritualmente simboliza pureza que no es ingenuidad sino integridad. En armonización sonora suena casi literal: al golpear cuenco cerca de jadeita, el timbre se vuelve más puro, menos metálico. Se coloca sobre corazón en meditaciones de auto-valor y merecimiento. Ideal para líderes que quieren corazón sin perder claridad. Se limpia con agua y luna. Simbología de nobleza interna, no estatus social.`,
-    foto: "/piedras/jadeita.jpg",
+    foto: "/piedras/jadeita.png",
   },
   {
     id: "jaspe-rojo",
@@ -494,7 +494,7 @@ export const piedras: Piedra[] = [
     espiritual: `Voluntad encarnada, guerrero pacífico.`,
     armonizacion: `Colocar en raíz con tambor y cuenco C. Marca pulso de tierra.`,
     descripcion: `Jaspe Rojo es cuarzo opaco rojo terracota, piedra de guerreros antiguos y de mujeres en parto. En paradigma holístico es piedra de la resistencia amable: no fuerza bruta, constancia. Energéticamente calienta y densifica, ideal para personas que se sienten sin energía vital. Emocionalmente ayuda a sostener proyectos largos sin quemarse, recordando pausas. Espiritualmente honra al guerrero que protege sin atacar. En armonización sonora se usa como metrónomo natural: colocado sobre raíz mientras se toca tambor a ritmo de corazón 60-70 bpm, ayuda a sincronizar cuerpo y sonido. Muy usado en ceremonias de inicio y cierre de ciclos. Se limpia con tierra y agua breve. Creencia ancestral de fuerza vital, no tratamiento para fatiga médica.`,
-    foto: "/piedras/jaspe-rojo.jpg",
+    foto: "/piedras/jaspe-rojo.png",
   },
   {
     id: "jaspe-dalmata",
@@ -508,7 +508,7 @@ export const piedras: Piedra[] = [
     espiritual: `Espiritualidad que ríe, no que juzga.`,
     armonizacion: `Repartir piedritas alrededor del espacio sonoro, crea ambiente lúdico para niños y adultos tensos.`,
     descripcion: `Jaspe Dálmata es beige claro con manchas negras de turmalina, como perro dálmata. Es alegre, imperfecta, imperfectamente perfecta. En mirada holística es piedra del niño que no se tomó demasiado en serio la espiritualidad. Energéticamente aligera pesadez existencial sin negar profundidad. Emocionalmente ayuda a quienes viven con culpa por disfrutar. Se le atribuye proteger de pesadillas y fomentar humor. Espiritualmente enseña que lo sagrado también juega. En armonización sonora es ideal para sesiones con niños, familias o grupos muy mentales: esparcir dálmatas alrededor del círculo de cuencos hace que el ambiente se vuelva menos solemne y más accesible. Su vibración es juguetona, compatible con tambor y canto. Se limpia con agua y sol suave. Símbolo ancestral de alegría encarnada, no juguete.`,
-    foto: "/piedras/jaspe-dalmata.jpg",
+    foto: "/piedras/jaspe-dalmata.png",
   },
   {
     id: "jaspe-picture",
@@ -522,7 +522,7 @@ export const piedras: Piedra[] = [
     espiritual: `Conexión con lugar, pertenencia geográfica.`,
     armonizacion: `Colocar frente a participantes durante gong paisaje, invita a viajar sin moverse.`,
     descripcion: `Jaspe Picture parece pintura de desierto, montañas y ríos, cada pieza un paisaje. En tradición holística es piedra del arraigo planetario y de la visión panorámica. Energéticamente ayuda a salir de la narrativa pequeña y ver historia más grande. Emocionalmente sostiene en mudanzas, desarraigo y duelo por lugar. Espiritualmente conecta con espíritu del lugar, genius loci. En armonización sonora se usa como ancla visual: colocar un jaspe picture frente a quien recibe gong de paisaje sonoro ayuda a que la mente viaje sin disociar, manteniendo referencia de tierra. Ideal para meditaciones de pertenencia y para sanar relación con hogar. Se limpia con tierra. Creencia ancestral de mapa interior, no sustituto de apoyo en migración.`,
-    foto: "/piedras/jaspe-picture.jpg",
+    foto: "/piedras/jaspe-picture.png",
   },
   {
     id: "kunzita",
@@ -536,7 +536,7 @@ export const piedras: Piedra[] = [
     espiritual: `Amor divino en forma humana, ternura poderosa.`,
     armonizacion: `Colocar sobre corazón con cuenco de cuarzo rosa 432 Hz. Facilita llanto liberador dulce.`,
     descripcion: `Kunzita es espodumena rosa-lila, pleocroica, que parece amanecer en hielo. Descubierta en 1902, es piedra relativamente nueva para la humanidad. En paradigma holístico es una de las piedras de amor más elevadas, no empalagosa. Su energía es como caricia que no invade. Emocionalmente ayuda a quienes cerraron corazón con armadura de independencia extrema. Se le atribuye disolver muros sin forzar vulnerabilidad. Espiritualmente conecta corazón humano con amor incondicional sin bypass. En armonización sonora es potente: colocada sobre esternón con cuenco de corazón en 432 Hz, muchos reportan calor que sube a garganta y ganas de respirar profundo. Ideal para meditaciones de auto-compasión y para sanar vínculo materno. Es frágil y fotosensible, se decolora al sol. Limpiar solo con sonido y luna. Simbología de amor elevado, no terapia.`,
-    foto: "/piedras/kunzita.jpg",
+    foto: "/piedras/kunzita.png",
   },
   {
     id: "labradorita",
@@ -550,7 +550,7 @@ export const piedras: Piedra[] = [
     espiritual: `Mago interno, sincronicidad.`,
     armonizacion: `Colocar en manos del terapeuta de sonido, filtra sin bloquear. Brilla con luz de cuenco.`,
     descripcion: `Labradorita es gris oscuro que destella azul, verde, dorado al moverla, labradorescencia. De Labrador, Canadá, piedra de magos. En mirada holística es escudo que no cierra, sino que hace invisible a energías densas. Energéticamente se siente como capa de plumas iridiscentes. Emocionalmente protege a empáticos y terapeutas del agotamiento por sobre-identificación. Espiritualmente despierta mago interno: ver señales, confiar en intuición. En armonización sonora es imprescindible para quien toca: sostener labradorita en mano no dominante mientras se tocan cuencos y gongs ayuda a no drenarse. Colocada en altar, su destello parece responder al sonido. Se usa en meditaciones de protección luminosa y para cerrar portales energéticos tras sesión intensa. Limpiar con humo y luna. Creencia ancestral de magia protectora, no escudo médico.`,
-    foto: "/piedras/labradorita.jpg",
+    foto: "/piedras/labradorita.png",
   },
   {
     id: "lapislazuli",
@@ -564,7 +564,7 @@ export const piedras: Piedra[] = [
     espiritual: `Maestro interno, memoria akáshica.`,
     armonizacion: `Colocar sobre tercer ojo con cuenco de lapislázuli si hay, o con gong planetario. Profundiza palabra canalizada.`,
     descripcion: `Lapislázuli es azul real con pirita dorada como cielo estrellado, molido para azul ultramar de pintores renacentistas. Fue piedra de faraones y reyes. En tradición holística es piedra del maestro interno y de la verdad que no necesita gritar. Energéticamente denso y elevado a la vez, une garganta y tercer ojo. Emocionalmente ayuda a quienes saben mucho pero no se atreven a enseñar por síndrome de impostor. Se le atribuye despertar memoria de sabiduría ancestral. Espiritualmente es puerta a registros akáshicos sin perder discernimiento. En armonización sonora se coloca sobre frente con gong de frecuencia de Saturno 147.85 Hz para meditaciones de propósito y canalización. Su pirita interna parece vibrar con el metal del gong. Se limpia con humo, no agua con sal. Simbología de realeza espiritual, no título académico.`,
-    foto: "/piedras/lapislazuli.jpg",
+    foto: "/piedras/lapislazuli.png",
   },
   {
     id: "larimar",
@@ -578,7 +578,7 @@ export const piedras: Piedra[] = [
     espiritual: `Comunicación desde paz, no desde herida.`,
     armonizacion: `Colocar sobre garganta con cuenco de agua. Su sonido es de ola, ideal para verano.`,
     descripcion: `Larimar solo existe en República Dominicana, azul celeste con vetas blancas como mar Caribe en piedra. Descubierto en 1974, es piedra joven. En paradigma holístico es Atlántida recordada: paz oceánica. Energéticamente es de las más refrescantes, apaga incendio interno de estrés. Emocionalmente ayuda a quienes explotan o se tragan enojo, enseñando pausa entre estímulo y respuesta. Espiritualmente une garganta y corazón en comunicación no violenta. En armonización sonora es delicia en verano o en sesiones de ira: colocado sobre garganta mientras suena cuenco de cristal con agua dentro, genera sensación de ola que lava. Ideal para meditaciones de perdón y para niños con frustración. Es blando y sensible a sol y químicos. Limpiar con agua breve y luna. Creencia ancestral de paz marina, no tratamiento para hipertensión.`,
-    foto: "/piedras/larimar.jpg",
+    foto: "/piedras/larimar.png",
   },
   {
     id: "malaquita",
@@ -592,7 +592,7 @@ export const piedras: Piedra[] = [
     espiritual: `Transformación a través de verdad incómoda.`,
     armonizacion: `Usar con cautela y poco tiempo con gong. Potente para romper estancamiento sonoro.`,
     descripcion: `Malaquita es verde bandeado intenso, verde selva, con ojos. Carbonato de cobre, potente. En mirada holística es la cirujana: no adormece, muestra. Energéticamente muy fuerte, no para uso diario sin guía. Emocionalmente puede traer llanto repentino o confrontación, por lo que se usa con contención. Se le atribuye liberar traumas de corazón enquistados. Espiritualmente enseña que sanar a veces duele antes de aliviar. En armonización sonora se usa con respeto: colocar 1 minuto sobre corazón durante gong intenso puede romper coraza antigua. No se deja mucho, su cobre es activo. Muchos terapeutas la tienen cerca pero no encima. Se limpia con humo, nunca sal ni agua prolongada, es tóxica si se ingiere polvo. Uso ritual de transformación, no intervención médica. Siempre acompañada de cuarzo rosa para suavizar.`,
-    foto: "/piedras/malaquita.jpg",
+    foto: "/piedras/malaquita.png",
   },
   {
     id: "morganita",
@@ -606,7 +606,7 @@ export const piedras: Piedra[] = [
     espiritual: `Amor angélico encarnado.`,
     armonizacion: `Colocar sobre corazón con cuenco de cuarzo rosa y canto de mantras de Tara.`,
     descripcion: `Morganita es berilo rosa melocotón, hermana de esmeralda y aguamarina, nombrada por J.P. Morgan. Transparente y suave. En tradición holística es amor que no exige, no retiene, no dramatiza. Energéticamente ligera, como perfume de rosas. Emocionalmente ayuda a quienes aman con ansiedad, enseñando a amar sin poseer. Se le atribuye conectar con amor de guías y con auto-compasión. Espiritualmente es corazón que ve lo divino en lo humano. En armonización sonora se usa sobre pecho con cuenco de nota F en 639 Hz, frecuencia de conexión, y canto de mantra Om Mani Padme Hum. Facilita respiración completa y sensación de pecho que se abre como flor. Ideal para duelos amorosos suaves. Se limpia con luna y sonido. Simbología de amor ligero, no promesa romántica.`,
-    foto: "/piedras/morganita.jpg",
+    foto: "/piedras/morganita.png",
   },
   {
     id: "obsidiana-negra",
@@ -620,7 +620,7 @@ export const piedras: Piedra[] = [
     espiritual: `Muerte simbólica, renacimiento.`,
     armonizacion: `Colocar en raíz o en manos durante gong oscuro. Absorbe exceso de sonido para integrar.`,
     descripcion: `Obsidiana Negra es lava enfriada tan rápido que no cristalizó, vidrio natural, filo quirúrgico. Usada como espejo por aztecas y mayas. En paradigma holístico es espejo del alma: muestra lo que evitas ver, sin adorno. Energéticamente muy protectora y muy intensa, no para personas muy frágiles sin contención. Emocionalmente ayuda a cortar lazos energéticos y a ver patrones de auto-sabotaje. Espiritualmente representa vacío fértil, noche oscura que gesta. En armonización sonora se usa como cierre: después de baño intenso, sostener obsidiana en manos mientras suena gong grave en decrescendo ayuda a recoger fragmentos y volver. Se usa en meditaciones de corte y liberación. Se limpia con agua y tierra. Creencia ancestral de espejo de verdad, no herramienta psicológica clínica. Manejar con respeto, su filo corta.`,
-    foto: "/piedras/obsidiana-negra.jpg",
+    foto: "/piedras/obsidiana-negra.png",
   },
   {
     id: "obsidiana-nevada",
@@ -634,7 +634,7 @@ export const piedras: Piedra[] = [
     espiritual: `Integración, no polaridad.`,
     armonizacion: `Colocar sobre corona y raíz simultáneamente con dos piedras, une cielo y tierra con gong.`,
     descripcion: `Obsidiana Nevada es obsidiana negra con inclusiones blancas de cristobalita como copos de nieve, llamada también copo de nieve. En mirada holística es maestra de equilibrio: recuerda que en la noche más negra hay estrellas. Energéticamente menos intensa que negra pura, más apta para trabajo diario. Emocionalmente ayuda a quienes están en duelo o depresión leve a no perder de vista luz, sin forzar positivismo. Espiritualmente enseña integración de polaridades. En armonización sonora se usa en par: una en raíz, otra en corona, mientras suena gong que va de grave a agudo, creando puente. Su patrón moteado hace que el sonido se perciba más estructurado. Ideal para meditaciones de integración y para quienes temen a la obsidiana negra. Se limpia con humo. Simbología de esperanza encarnada, no tratamiento médico.`,
-    foto: "/piedras/obsidiana-nevada.jpg",
+    foto: "/piedras/obsidiana-nevada.png",
   },
   {
     id: "onix-negro",
@@ -648,7 +648,7 @@ export const piedras: Piedra[] = [
     espiritual: `Fuerza silenciosa, perseverancia.`,
     armonizacion: `Colocar en círculo alrededor del espacio sonoro para contener vibración. Evita dispersión.`,
     descripcion: `Ónix Negro es calcedonia negra uniforme, pulido espejo, confundido con obsidiana pero más ligero. En tradición holística es guardián de límites. Mientras obsidiana muestra, ónix contiene. Energéticamente crea perímetro, ideal para personas que se sienten invadidas. Emocionalmente enseña a sostener decisión sin necesidad de justificar. Se le atribuye ayudar en duelo a no desbordarse. Espiritualmente es disciplina que no castiga, sostiene. En armonización sonora se usa para delimitar espacio: colocar 4 ónix en esquinas del mat de sonido evita que la vibración se escape ansiosa y que entre ruido externo. El gong suena más contenido, más íntimo. Ideal para sesiones en lugares con mucha gente. Se limpia con agua breve. Creencia ancestral de contención, no aislamiento emocional patológico.`,
-    foto: "/piedras/onix-negro.jpg",
+    foto: "/piedras/onix-negro.png",
   },
   {
     id: "opalo-blanco",
@@ -662,7 +662,7 @@ export const piedras: Piedra[] = [
     espiritual: `Conexión con niño cósmico, juego sagrado.`,
     armonizacion: `Colocar cerca de cuenco de cristal, refleja luz y sonido. Potencia imaginación en baño sonoro.`,
     descripcion: `Ópalo Blanco es sílice con agua, juego de color interno que cambia al moverlo, como aurora. Muy frágil y sensible. En paradigma holístico es piedra del asombro: devuelve capacidad de maravillarse. Energéticamente amplifica lo que hay, por eso se usa con intención clara. Emocionalmente combate cinismo y apatía creativa. Espiritualmente conecta con memoria de alegría sin motivo. En armonización sonora es visualmente mágico: colocar ópalo cerca de cuenco de cristal iluminado hace que sus fuegos se reflejen, y el sonido parece tener color. Se usa en meditaciones creativas y para cerrar sesiones con sensación de magia. No mojar prolongado, no sol fuerte, se deshidrata. Limpiar con sonido y luna. Simbología de imaginación sagrada, no garantía de inspiración.`,
-    foto: "/piedras/opalo-blanco.jpg",
+    foto: "/piedras/opalo-blanco.png",
   },
   {
     id: "opalo-de-fuego",
@@ -676,7 +676,7 @@ export const piedras: Piedra[] = [
     espiritual: `Kundalini juguetona, no forzada.`,
     armonizacion: `Colocar sobre sacro con cuenco naranja y tambor rápido. Enciende danza espontánea.`,
     descripcion: `Ópalo de Fuego es naranja translúcido con destellos internos, como atardecer atrapado. De México principalmente. En mirada holística es piedra de la pasión sin drama: fuego que ilumina no que destruye. Energéticamente caliente y rápida, ideal para estancamiento creativo. Emocionalmente ayuda a recuperar ganas de jugar, bailar, seducir la vida. Se le atribuye despertar kundalini de forma suave y lúdica. Espiritualmente honra sacro como centro de creación. En armonización sonora se coloca sobre vientre bajo con cuenco de nota D y ritmo de tambor alegre 80-90 bpm, invitando a movimiento pélvico libre. Ideal para talleres de danza sonora y para desbloquear vergüenza corporal. Muy delicado, no agua ni sol extremo. Limpiar con sonido. Creencia ancestral de fuego creativo, no afrodisíaco médico.`,
-    foto: "/piedras/opalo-de-fuego.jpg",
+    foto: "/piedras/opalo-de-fuego.png",
   },
   {
     id: "ojo-de-tigre",
@@ -690,7 +690,7 @@ export const piedras: Piedra[] = [
     espiritual: `Poder personal con humildad.`,
     armonizacion: `Sostener en mano dominante mientras suena cuenco plexo. Marca ritmo de decisión.`,
     descripcion: `Ojo de Tigre es cuarzo con fibras de crocidolita, efecto ojo de gato dorado marrón que se mueve con luz. Talismán de viajeros y comerciantes. En tradición holística es piedra del poder personal práctico: no poder sobre otros, poder sobre tu propia duda. Energéticamente caliente, enfocada, como rayo de sol a través de lupa. Emocionalmente ayuda a pasar de idea a acción sin perfeccionismo. Se le atribuye atraer prosperidad por claridad, no por magia. Espiritualmente une plexo y tierra: manifestar con integridad. En armonización sonora se sostiene en mano derecha mientras suena cuenco de plexo E y se golpea suavemente tambor, marcando intención de acción. Ideal para meditaciones de emprendimiento consciente y para cerrar sesiones con anclaje de propósito. Se limpia con sol suave y sonido. Simbología de coraje enfocado, no amuleto de suerte financiera garantizada.`,
-    foto: "/piedras/ojo-de-tigre.jpg",
+    foto: "/piedras/ojo-de-tigre.png",
   },
   {
     id: "ojo-de-halcon",
@@ -704,7 +704,7 @@ export const piedras: Piedra[] = [
     espiritual: `Perspectiva de águila, testigo compasivo.`,
     armonizacion: `Colocar sobre tercer ojo con gong de viento. Facilita visión panorámica en baño sonoro.`,
     descripcion: `Ojo de Halcón es hermano azul grisáceo del ojo de tigre, con fibras de crocidolita azul. Menos conocido pero profundamente visionario. En paradigma holístico es ojo del testigo: ver sin engancharse. Energéticamente fresco y elevado, ideal para quienes se pierden en emociones ajenas. Emocionalmente ayuda a tomar distancia sana sin frialdad. Se le atribuye mejorar comunicación desde perspectiva amplia, no reactiva. Espiritualmente conecta tercer ojo y garganta: ver y decir verdad con altura. En armonización sonora se coloca sobre frente con gong de frecuencia de aire, viento, y cuenco de nota A, facilitando sensación de volar sobre propia historia. Ideal para meditaciones de desidentificación y para terapeutas. Se limpia con humo y luna. Creencia ancestral de visión elevada, no disociación.`,
-    foto: "/piedras/ojo-de-halcon.jpg",
+    foto: "/piedras/ojo-de-halcon.png",
   },
   {
     id: "ojo-de-buey",
@@ -718,7 +718,7 @@ export const piedras: Piedra[] = [
     espiritual: `Paciencia encarnada, fuerza mansa.`,
     armonizacion: `Colocar en raíz con tambor grave lento, pulso de tierra profunda.`,
     descripcion: `Ojo de Buey es ojo de tigre rojo marrón, teñido por calor natural, efecto chatoyante rojizo. Energía de toro sagrado, fuerza serena. En mirada holística es piedra de la resistencia paciente, ideal para periodos largos de esfuerzo. Energéticamente cálida, densa, estabilizadora. Emocionalmente ayuda a quienes se agotan por querer todo ya, enseñando ritmo de buey: lento, constante, llega. Espiritualmente honra trabajo como oración. En armonización sonora se coloca sobre raíz y se toca tambor a 50 bpm, pulso de corazón en reposo, para meditaciones de perseverancia. Su brillo rojizo parece latir con tambor. Ideal para emprendedores en fase de siembra y para sanar relación con esfuerzo. Se limpia con tierra y sol suave. Simbología de fuerza mansa, no explotación.`,
-    foto: "/piedras/ojo-de-buey.jpg",
+    foto: "/piedras/ojo-de-buey.png",
   },
   {
     id: "peridoto",
@@ -732,7 +732,7 @@ export const piedras: Piedra[] = [
     espiritual: `Corazón solar, alegría con raíces.`,
     armonizacion: `Colocar sobre plexo-corazón con cuenco F y E en intervalo. Limpia después de sesión intensa.`,
     descripcion: `Peridoto es olivino verde lima brillante, una de las pocas gemas que solo viene en verde, formada en manto terrestre y a veces en meteoritos. En tradición holística es piedra del corazón que se atreve a brillar sin culpa. Energéticamente se siente como limonada verde en pecho apretado, detox. Emocionalmente trabaja envidia, celos y comparación, devolviendo auto-valor. Se le atribuye liberar patrones de victimismo. Espiritualmente une corazón y plexo: amar y manifestar sin culpa. En armonización sonora se usa como limpiador post-sesión: colocar peridoto sobre plexo mientras suena cuenco de corazón y se hace sonar campana tibetana pequeña limpia residuos emocionales. Ideal para cerrar duelos y para terapeutas después de día intenso. Se limpia con agua y luna. Creencia ancestral de liberación de resentimiento, no detox médico.`,
-    foto: "/piedras/peridoto.jpg",
+    foto: "/piedras/peridoto.png",
   },
   {
     id: "pirita",
@@ -746,7 +746,7 @@ export const piedras: Piedra[] = [
     espiritual: `Abundancia como responsabilidad, no acumulación.`,
     armonizacion: `Colocar alrededor de cuenco plexo en círculo, refleja sonido y luz. Potencia afirmaciones.`,
     descripcion: `Pirita es sulfuro de hierro cúbico dorado metálico, brillante como oro, llamada oro de tontos con ironía sabia. En paradigma holístico es piedra de la manifestación con estructura: no solo visualizar, hacer. Energéticamente muy protectora, crea escudo que refleja negatividad. Emocionalmente ayuda a poner límites a manipulación y a recuperar poder personal tras engaño. Se le atribuye atraer prosperidad por claridad de acción, no por suerte. Espiritualmente enseña que abundancia sin ética es vacía. En armonización sonora se coloca en círculo alrededor de cuenco de plexo E, sus caras reflejan luz y sonido, creando cámara de resonancia dorada. Ideal para meditaciones de prosperidad consciente y para proteger espacio de terapia. No mojar, se oxida. Limpiar con humo y sonido. Simbología de oro interior, no inversión financiera.`,
-    foto: "/piedras/pirita.jpg",
+    foto: "/piedras/pirita.png",
   },
   {
     id: "prehnita",
@@ -760,7 +760,7 @@ export const piedras: Piedra[] = [
     espiritual: `Premonición amorosa, guía sin miedo.`,
     armonizacion: `Colocar sobre corazón con cuenco verde claro, facilita descanso después de baño sonoro.`,
     descripcion: `Prehnita es verde pálido amarillento translúcido, a veces con inclusiones de epidota, parece uva verde. Primera gema nombrada por persona, Coronel Prehn. En mirada holística es piedra del corazón que sueña: une corazón y tercer ojo sin dramatismo. Energéticamente suave, jardinera, ayuda a cultivar paz. Emocionalmente calma ansiedad anticipatoria, miedo a que algo malo pase si te relajas. Se le atribuye facilitar sueños proféticos amables y recordarlos. Espiritualmente es guía que no asusta. En armonización sonora se coloca sobre corazón al final de sesión, con cuenco de nota F suave y campana de viento, ayudando a integrar sin insomnio. Ideal para personas con pesadillas y para terapeutas que quieren soñar soluciones. Se limpia con agua breve y luna. Creencia ancestral de corazón profético, no adivinación.`,
-    foto: "/piedras/prehnita.jpg",
+    foto: "/piedras/prehnita.png",
   },
   {
     id: "rodocrosita",
@@ -774,7 +774,7 @@ export const piedras: Piedra[] = [
     espiritual: `Corazón que se da permiso de ser tierno.`,
     armonizacion: `Colocar sobre corazón con cuenco rosa y canto suave. Facilita llanto dulce de liberación.`,
     descripcion: `Rodocrosita es rosa frambuesa con bandas blancas, a veces veteada, piedra nacional de Argentina. Manganeso puro, suave y amorosa. En tradición holística es la piedra de la niña interior, no en sentido infantilizado sino honrado. Energéticamente es de las más amorosas, cálida y envolvente. Emocionalmente trabaja herida de no haber sido visto o amado como se necesitaba, sin culpar. Se le atribuye capacidad de reprogramar diálogo interno crítico hacia ternura. Espiritualmente enseña que vulnerabilidad es fuerza. En armonización sonora se coloca sobre corazón con cuenco de nota F en 639 Hz y canto de cuna o mantra de Tara, facilitando liberación emocional dulce sin colapso. Ideal para sesiones de sanación de linaje materno y autoamor. Es blanda, no agua prolongada ni sol fuerte. Limpiar con sonido y luna. Simbología de amor infantil reparado, no terapia psicológica.`,
-    foto: "/piedras/rodocrosita.jpg",
+    foto: "/piedras/rodocrosita.png",
   },
   {
     id: "rodonita",
@@ -788,7 +788,7 @@ export const piedras: Piedra[] = [
     espiritual: `Corazón con límites, amor con discernimiento.`,
     armonizacion: `Colocar sobre corazón magullado con cuenco de corazón y gong suave. Sostiene sin abrumar.`,
     descripcion: `Rodonita es rosa con vetas y manchas negras de óxido de manganeso, como corazón con cicatrices honradas. En paradigma holístico es piedra de primeros auxilios para corazón herido por traición o pérdida. No es cuarzo rosa etéreo, es terrenal, con raíz. Energéticamente contiene y al mismo tiempo limpia. Emocionalmente ayuda a procesar enojo y dolor sin quedarse en víctima. Se le atribuye equilibrar dar y recibir. Espiritualmente enseña que perdonar no es olvidar ni volver. En armonización sonora se coloca directamente sobre esternón dolorido con cuenco de corazón F y gong de corazón 136.1 Hz, sostenido, no percutido fuerte. Facilita respiración completa tras susto emocional. Ideal para duelos amorosos y para terapeutas en burnout afectivo. Se limpia con agua breve. Creencia ancestral de reparación cardíaca, no cardiología.`,
-    foto: "/piedras/rodonita.jpg",
+    foto: "/piedras/rodonita.png",
   },
   {
     id: "selenita",
@@ -802,7 +802,7 @@ export const piedras: Piedra[] = [
     espiritual: `Conexión con luna y guías, canal limpio.`,
     armonizacion: `Pasar varita de selenita alrededor de cuencos antes de tocar, como sahumado de luz. Limpia instrumentos.`,
     descripcion: `Selenita es yeso cristalizado, blanca satinada, fibra óptica natural, luz de luna solidificada, nombrada por Selene. Extremadamente blanda y soluble. En mirada holística es la escoba de luz por excelencia: limpia sin absorber, no necesita limpieza casi. Energéticamente eleva vibración de espacio al instante. Emocionalmente aporta claridad sin esfuerzo mental. Espiritualmente se vincula a corona, luna y a comunicación con guía. En armonización sonora es herramienta de limpieza: pasar varita de selenita alrededor de cuencos y gongs antes de sesión limpia residuos de sesiones anteriores mejor que humo para algunos. Se coloca en ventana para cargar cuencos. Nunca mojar, se disuelve. No hacer elixir directo. Su luz perlada hace que cualquier set suene más etéreo. Ideal para altares y para mantener sala de terapia limpia. Simbología de luz lunar, no lámpara.`,
-    foto: "/piedras/selenita.jpg",
+    foto: "/piedras/selenita.png",
   },
   {
     id: "serpentina",
@@ -816,7 +816,7 @@ export const piedras: Piedra[] = [
     espiritual: `Kundalini enraizada, sabiduría de tierra.`,
     armonizacion: `Colocar a lo largo de columna con cuencos que suben de C a B. Acompaña ascenso de gong.`,
     descripcion: `Serpentina es verde oliva jaspeada, cerosa, parece piel de serpiente, de ahí su nombre. Asociada a kundalini desde antigüedad. En tradición holística es piedra de la muda: deja lo que ya no te sirve como serpiente deja piel. Energéticamente desintoxicante suave, ideal para transiciones. Emocionalmente ayuda a soltar control por miedo y a confiar en proceso corporal. Se le atribuye despertar kundalini de forma segura y enraizada, no explosiva. Espiritualmente conecta raíz y corazón: subir sin despegarse. En armonización sonora se coloca a lo largo de columna vertebral, de raíz a corazón, mientras se tocan cuencos en escala ascendente C-D-E-F, acompañando ascenso de energía con sonido. Ideal para meditaciones de kundalini suave y para liberar tensión de espalda. Se limpia con agua y tierra. Creencia ancestral de serpiente sabia, no activación médica.`,
-    foto: "/piedras/serpentina.jpg",
+    foto: "/piedras/serpentina.png",
   },
   {
     id: "sodalita",
@@ -830,7 +830,7 @@ export const piedras: Piedra[] = [
     espiritual: `Verdad dicha con lógica y corazón.`,
     armonizacion: `Colocar en frente durante estudio de sonido, aclara teoría de cuencos y notas.`,
     descripcion: `Sodalita es azul marino con vetas blancas de calcita, como cielo nocturno con nubes, a veces confundida con lapislázuli sin pirita. En paradigma holístico es piedra del estudiante y del escritor: une lógica y símbolo. Energéticamente fresca, organizadora, ideal para mente dispersa. Emocionalmente ayuda a comunicar ideas complejas sin enredarse. Se le atribuye mejorar estudio y memoria. Espiritualmente enseña que verdad sin claridad no llega. En armonización sonora es compañera de estudio: colocar sodalita sobre escritorio mientras se aprenden notas de cuencos y frecuencias planetarias ayuda a retener. Durante baño sonoro, sobre garganta y frente, facilita que participante comprenda lo que siente y pueda ponerlo en palabras después. Se limpia con agua breve y luna. Simbología de mente clara, no nootrópico.`,
-    foto: "/piedras/sodalita.jpg",
+    foto: "/piedras/sodalita.png",
   },
   {
     id: "sugilita",
@@ -844,7 +844,7 @@ export const piedras: Piedra[] = [
     espiritual: `Amor incondicional violeta, servicio.`,
     armonizacion: `Colocar sobre corona con gong violeta y cuenco de amatista. Eleva baño a ceremonia.`,
     descripcion: `Sugilita es púrpura intenso a lila, rara, descubierta en 1944 en Japón, nombrada por geólogo Sugil. Considerada piedra de nueva era por excelencia. En mirada holística es amor violeta: amor que protege sin poseer. Energéticamente muy elevada y a la vez protectora, como manto púrpura. Emocionalmente ayuda en crisis existencial, cuando nada tiene sentido, aportando sentido de misión. Se le atribuye conectar con propósito de alma. Espiritualmente es corona y tercer ojo abiertos con amor. En armonización sonora se usa como piedra de ceremonia: colocada en corona durante gong violeta y cuenco de amatista, eleva baño sonoro de relajación a rito de sanación. Ideal para terapeutas que quieren proteger su campo sin cerrarse. Es rara y cara, pero pequeña basta. Limpiar con sonido y luna. Creencia ancestral moderna de amor violeta, no tratamiento para depresión clínica.`,
-    foto: "/piedras/sugilita.jpg",
+    foto: "/piedras/sugilita.png",
   },
   {
     id: "tanzanita",
@@ -858,7 +858,7 @@ export const piedras: Piedra[] = [
     espiritual: `Trabajador de luz, comunicación de lo invisible.`,
     armonizacion: `Colocar sobre garganta y tercer ojo con cuenco índigo. Facilita canalización sonora.`,
     descripcion: `Tanzanita solo existe en Tanzania, azul violeta pleocroico, más rara que diamante. Descubierta en 1967, gema del siglo XX. En tradición holística es piedra del puente: trae información de planos sutiles a lenguaje humano. Energéticamente elevada y comunicativa, une tercer ojo y garganta. Emocionalmente ayuda a quienes se sienten raros o fuera de lugar, honrando diferencia como don. Se le atribuye facilitar trabajo de vidas pasadas y propósito. Espiritualmente es traductora de lo invisible. En armonización sonora se coloca en garganta y frente durante gong de frecuencia de Neptuno 211.44 Hz, facilitando canto espontáneo y canalización de melodía. Ideal para facilitadores de sonido que cantan mantras intuitivos. Frágil, sensible a golpes y sol. Limpiar con sonido. Simbología de puente estelar, no mediumnidad garantizada.`,
-    foto: "/piedras/tanzanita.jpg",
+    foto: "/piedras/tanzanita.png",
   },
   {
     id: "topacio-azul",
@@ -872,7 +872,7 @@ export const piedras: Piedra[] = [
     espiritual: `Verdad con alegría, no solemnidad.`,
     armonizacion: `Colocar sobre garganta con cuenco G. Aclara voz de facilitador, ideal para guiar meditación.`,
     descripcion: `Topacio Azul natural es azul pálido, mucho del mercado es irradiado para azul intenso. Aun así, su energía es cielo. En paradigma holístico es piedra de la comunicación cristalina y alegre. No garganta tensa, garganta juguetona. Energéticamente fresco y expansivo. Emocionalmente ayuda a hablar en público sin pánico, a decir verdad sin culpa. Se le atribuye atraer amistades afines por resonancia. Espiritualmente enseña que verdad puede ser ligera. En armonización sonora se coloca sobre garganta del facilitador, no del receptor, para que su guía sea clara y sin esfuerzo. Con cuenco de nota G en 384 Hz, la voz se vuelve más resonante. Ideal para profesores de yoga y terapeutas de sonido. Se limpia con agua y luna. Creencia ancestral de comunicación alegre, no foniatría.`,
-    foto: "/piedras/topacio-azul.jpg",
+    foto: "/piedras/topacio-azul.png",
   },
   {
     id: "topacio-imperial",
@@ -886,7 +886,7 @@ export const piedras: Piedra[] = [
     espiritual: `Liderazgo con corazón, rey sabio.`,
     armonizacion: `Colocar sobre plexo con cuenco dorado y gong solar. Potencia intención de propósito.`,
     descripcion: `Topacio Imperial es topacio dorado rosado, naranja champán, solo de Minas Gerais, Brasil, piedra de emperadores. Más valioso que azul. En mirada holística es piedra de la dignidad recuperada. No es ego inflado, es valor intrínseco reconocido. Energéticamente cálido, solar, como miel al sol. Emocionalmente trabaja merecimiento, especialmente en personas que dan mucho y reciben poco. Se le atribuye atraer reconocimiento por coherencia. Espiritualmente une plexo y corona: liderar desde alma. En armonización sonora se coloca sobre plexo con gong de sol 126.22 Hz y cuenco de nota E dorado, para meditaciones de propósito y liderazgo consciente. Facilita postura erguida sin tensión. Ideal para cierre de programas de mentoría. Se limpia con sol suave y luna. Simbología de nobleza interior, no título imperial.`,
-    foto: "/piedras/topacio-imperial.jpg",
+    foto: "/piedras/topacio-imperial.png",
   },
   {
     id: "turmalina-negra",
@@ -900,7 +900,7 @@ export const piedras: Piedra[] = [
     espiritual: `Raíz protegida, base segura para elevarse.`,
     armonizacion: `Colocar en 4 esquinas del espacio sonoro, como pilares de protección. Base de todo baño.`,
     descripcion: `Turmalina Negra o chorlo es silicato negro estriado, piroeléctrica, se carga al frotar. Piedra de protección más famosa del mundo. En tradición holística es guardián de umbral: no deja pasar lo que no es tuyo, pero no te aísla en burbuja. Energéticamente absorbe y transmuta densidad, no solo rebota. Emocionalmente esencial para empáticos, terapeutas y personas que trabajan con público. Espiritualmente da base segura: si raíz está segura, corona puede abrirse sin miedo. En armonización sonora es base: colocar 4 turmalinas en esquinas del espacio crea perímetro de contención que hace que el gong no disperse energía. Muchos terapeutas duermen con una bajo cama para no llevarse trabajo a casa. Se limpia con tierra y humo, no agua con sal prolongada. Uso simbólico de protección enraizada, no escudo electromagnético medido.`,
-    foto: "/piedras/turmalina-negra.jpg",
+    foto: "/piedras/turmalina-negra.png",
   },
   {
     id: "turmalina-rosa",
@@ -914,7 +914,7 @@ export const piedras: Piedra[] = [
     espiritual: `Amor que incluye sombra, no la niega.`,
     armonizacion: `Colocar sobre corazón con turmalina verde en par, crea circuito corazón completo.`,
     descripcion: `Turmalina Rosa es rubelita rosa a rojo, transparente, corazón de turmalina. Piroeléctrica como toda turmalina. En paradigma holístico es piedra del corazón valiente: amar sabiendo que todo es impermanente y aun así amar. Energéticamente cálida y eléctrica a la vez. Emocionalmente ayuda a soltar coraza de autosuficiencia afectiva. Se le atribuye atraer amor afín por resonancia, no por búsqueda ansiosa. Espiritualmente enseña que amor no es fusión, es encuentro. En armonización sonora se usa en par con verde sobre corazón, formando circuito: rosa da y verde recibe, equilibrando. Con cuenco de corazón F y gong de Venus, facilita respiración profunda y sensación de pecho que se abre sin miedo. Ideal para duelos amorosos y para abrirse a nueva relación sin repetir patrón. Se limpia con agua breve y luna. Simbología de amor valiente, no cupido.`,
-    foto: "/piedras/turmalina-rosa.jpg",
+    foto: "/piedras/turmalina-rosa.png",
   },
   {
     id: "turmalina-verde",
@@ -928,7 +928,7 @@ export const piedras: Piedra[] = [
     espiritual: `Corazón que cultiva, no que espera.`,
     armonizacion: `Colocar sobre corazón con plantas reales cerca, puente entre reino mineral y vegetal en sonido.`,
     descripcion: `Turmalina Verde o verdelita es verde a verde azulado transparente, una de las turmalinas más vitales. En mirada holística es jardinera del corazón: no solo abre, cultiva. Energéticamente fresca, como brote. Emocionalmente ayuda en burnout y en sensación de corazón cansado de tanto dar. Se le atribuye devolver curiosidad por la vida y por la naturaleza. Espiritualmente conecta corazón humano con corazón de la Tierra. En armonización sonora se coloca sobre pecho con plantas vivas cerca y cuenco de corazón F, creando puente mineral-vegetal-sonoro que muchos describen como sentir que el pecho respira como bosque. Ideal para meditaciones de reconexión con naturaleza y para sanar fatiga crónica leve de origen emocional. Se limpia con agua y tierra. Creencia ancestral de corazón vital, no energizante médico.`,
-    foto: "/piedras/turmalina-verde.jpg",
+    foto: "/piedras/turmalina-verde.png",
   },
   {
     id: "turmalina-sandia",
@@ -942,7 +942,7 @@ export const piedras: Piedra[] = [
     espiritual: `Corazón completo, no a medias.`,
     armonizacion: `Colocar sobre corazón con dos cuencos, uno rosa y uno verde, en intervalo de tercera.`,
     descripcion: `Turmalina Sandía es rosa en centro y verde alrededor, o viceversa, como sandía, a veces con capas. Muy buscada y alegre. En tradición holística es piedra del corazón completo: no solo amar, también dejarse amar; no solo dar, recibir. Energéticamente equilibrante, une polaridades afectivas. Emocionalmente ayuda a quienes dan mucho y reciben poco, o viceversa. Se le atribuye armonizar relación con madre y padre internos. Espiritualmente enseña que amor incluye vitalidad. En armonización sonora se coloca sobre corazón con cuenco rosa y verde en intervalo de tercera mayor, creando acorde de corazón que muchos sienten como abrazo. Ideal para talleres de pareja y para sanar patrones de codependencia afectiva. Se limpia con luna y agua breve. Simbología de corazón equilibrado, no terapia de pareja.`,
-    foto: "/piedras/turmalina-sandia.jpg",
+    foto: "/piedras/turmalina-sandia.png",
   },
   {
     id: "turquesa",
@@ -956,7 +956,7 @@ export const piedras: Piedra[] = [
     espiritual: `Comunicación con espíritu, puente.`,
     armonizacion: `Colocar sobre garganta y corazón con tambor y canto, piedra del cantor sagrado.`,
     descripcion: `Turquesa es fosfato de cobre y aluminio, azul cielo a verde, veteada, piedra sagrada de nativos americanos, persas y tibetanos. Talismán de viajeros. En paradigma holístico es puente cielo-tierra y garganta-corazón. Energéticamente protectora y comunicativa, no cierra, guía. Emocionalmente ayuda en ansiedad con sensación de estar solo en mundo hostil, dando sensación de compañía. Se le atribuye proteger en viajes físicos y existenciales. Espiritualmente conecta con voz del espíritu. En armonización sonora es piedra del cantor: colocada sobre garganta y corazón con tambor y canto de ícaros o mantras, facilita canto que viene de entraña, no de técnica. Ideal para círculos de canto y para facilitadores que usan voz. Porosa, no mojar con químicos, no sol extremo. Limpiar con humo y sonido. Creencia ancestral de protección viajera, no seguro de viaje.`,
-    foto: "/piedras/turquesa.jpg",
+    foto: "/piedras/turquesa.png",
   },
   {
     id: "unakita",
@@ -970,7 +970,7 @@ export const piedras: Piedra[] = [
     espiritual: `Visión con amor, no con juicio.`,
     armonizacion: `Colocar sobre corazón y frente con cuencos que van de F a A. Une emoción y visión.`,
     descripcion: `Unakita es epidota verde con feldespato rosa, moteada, parece musgo con flores, de Carolina del Norte. En mirada holística es piedra de la visión amorosa: ver pasado con ojos de amor, no de rencor. Energéticamente suave y equilibrante, ideal para integrar. Emocionalmente ayuda a soltar resentimiento que impide avanzar, sin negar dolor. Se le atribuye facilitar embarazo y maternidad consciente por su equilibrio. Espiritualmente enseña que visión sin corazón es fría. En armonización sonora se coloca una en corazón y otra en frente con cuencos de notas F y A, creando puente que ayuda a visualizar futuro sin miedo. Ideal para meditaciones de integración de historia personal y para cerrar ciclos. Se limpia con agua y tierra. Simbología de corazón visionario, no terapia de fertilidad médica.`,
-    foto: "/piedras/unakita.jpg",
+    foto: "/piedras/unakita.png",
   },
   {
     id: "zircon",
@@ -984,7 +984,7 @@ export const piedras: Piedra[] = [
     espiritual: `Memoria de alma, propósito antiguo.`,
     armonizacion: `Colocar sobre corona con cuenco de cristal ultra claro, amplifica luz.`,
     descripcion: `Zircón es nesosilicato brillante, alta dispersión como diamante, puede ser transparente, azul, rojo. El más antiguo mineral de la Tierra, 4.4 mil millones de años. En tradición holística es diamante ancestral: luz que viene de antes del tiempo. Energéticamente muy brillante y enraizante a la vez, une corona y raíz. Emocionalmente ayuda a recuperar autoestima tras haber sido opacado. Se le atribuye atraer prosperidad por claridad de propósito. Espiritualmente conecta con memoria de alma y con propósito antiguo. En armonización sonora se coloca sobre corona con cuenco de cristal de cuarzo de nota B, muy agudo, y su brillo parece multiplicar armónicos. Ideal para meditaciones de propósito de alma y para cerrar ciclos kármicos simbólicos. Se limpia con sonido y luna. Creencia ancestral de luz antigua, no geología médica.`,
-    foto: "/piedras/zircon.jpg",
+    foto: "/piedras/zircon.png",
   },
   {
     id: "zoisita-con-rubi",
@@ -998,7 +998,7 @@ export const piedras: Piedra[] = [
     espiritual: `Amor que actúa, no solo siente.`,
     armonizacion: `Colocar sobre corazón con gong de corazón y rubí. Fuego y tierra juntos.`,
     descripcion: `Zoisita con Rubí o anyolita es zoisita verde con inclusiones de rubí rojo y a veces anfíbol negro, contraste vibrante. De Tanzania. En paradigma holístico es corazón con coraje: rubí aporta fuego, zoisita tierra que contiene. Energéticamente estimulante y enraizante, no euforia vacía. Emocionalmente ayuda a salir de apatía afectiva, a volver a sentir con ganas. Se le atribuye equilibrar mente y corazón en decisiones difíciles. Espiritualmente enseña que amor sin acción es fantasía. En armonización sonora se coloca sobre corazón con gong de corazón 136.1 Hz y cuenco de nota F, su contraste rojo verde parece latir con sonido. Ideal para meditaciones de vitalidad y para sanar miedo a mostrar pasión. Se limpia con agua breve. Simbología de amor valiente, no afrodisíaco médico.`,
-    foto: "/piedras/zoisita-con-rubi.jpg",
+    foto: "/piedras/zoisita-con-rubi.png",
   },
   {
     id: "calcita-miel",
@@ -1012,7 +1012,7 @@ export const piedras: Piedra[] = [
     espiritual: `Dulzura como camino, no debilidad.`,
     armonizacion: `Colocar sobre plexo con cuenco amarillo y canto de mantras dulces, como Om Anandam.`,
     descripcion: `Calcita Miel es calcita dorada miel translúcida, cálida como tarde de otoño. Blanda y cerosa, como caramelo de tierra. En mirada holística es piedra de la dulzura recuperada: no dulzura empalagosa, dulzura que nutre. Energéticamente reconfortante, ideal para personas amargas por desilusión. Emocionalmente ayuda a volver a disfrutar pequeños placeres sin culpa. Se le atribuye mejorar digestión energética de experiencias. Espiritualmente enseña que lo dulce también es sagrado. En armonización sonora se coloca sobre plexo con cuenco de nota E en tono mayor y canto de mantras de alegría, facilitando sonrisa involuntaria y respiración abdominal profunda. Ideal para cerrar baños sonoros con sensación de postre espiritual. Muy frágil, no agua prolongada. Limpiar con sonido. Creencia ancestral de dulzura vital, no indicación nutricional.`,
-    foto: "/piedras/calcita-miel.jpg",
+    foto: "/piedras/calcita-miel.png",
   },
   {
     id: "piedra-luna-moonstone",
@@ -1026,7 +1026,7 @@ export const piedras: Piedra[] = [
     espiritual: `Femenino sagrado, intuición que no necesita probar.`,
     armonizacion: `Colocar sobre tercer ojo con cuenco de luna y gong lunar. Ideal para noches de luna llena sonora.`,
     descripcion: `Piedra Luna es feldespato con adularescencia azulada que flota, como luz de luna en agua. De Sri Lanka e India, sagrada para femenino. En tradición holística es piedra de la intuición cíclica y del ritmo. No lineal, lunar. Energéticamente fresca, calmante, como noche de verano. Emocionalmente ayuda a navegar cambios hormonales y emocionales sin dramatizar, honrando ciclo. Se le atribuye potenciar fertilidad intuitiva y sueños lúcidos. Espiritualmente conecta con diosa interior y con mareas. En armonización sonora es estrella de noches de luna llena: colocada sobre frente con gong lunar 210.42 Hz y cuencos de agua, facilita viaje sonoro de reconexión con ciclo menstrual, creativo y vital. Ideal para círculos de mujeres y para sanar relación con luna interna. Se limpia con luna llena, no sol fuerte. Simbología ancestral de luna, no tratamiento hormonal médico.`,
-    foto: "/piedras/piedra-luna-moonstone.jpg",
+    foto: "/piedras/piedra-luna-moonstone.png",
   },
   {
     id: "amonite-fosil",
@@ -1040,6 +1040,6 @@ export const piedras: Piedra[] = [
     espiritual: `Kundalini en espiral, renacimiento, eternidad en forma.`,
     armonizacion: `Piedra maestra de gong: colocar bajo gong o cuenco grande. Su espiral potencia overtones y expande sonido en 360°. Ideal para meditaciones de renacimiento y cierre de ciclos. Colocar en centro del círculo sonoro como vórtice.`,
     descripcion: `Amonite Fósil no es piedra sino cefalópodo marino extinto hace 65-70 millones de años, contemporáneo de dinosaurios. Su espiral perfecta sigue proporción áurea Fibonacci, geometría sagrada del universo. En paradigma holístico es fósil más venerado: guardián del tiempo profundo. Energéticamente no carga, transforma: toma energía vieja por un extremo de la espiral y la devuelve renovada por el otro, flujo infinito sin fin. Emocionalmente es cierre de ciclos por excelencia: ayuda a terminar relaciones, trabajos, identidades con honra, no con ruptura violenta. Activa kundalini en forma de espiral ascendente suave, no explosiva. Espiritualmente es renacimiento: muerte simbólica y vida nueva en misma forma. En armonización sonora es piedra maestra: colocar amonite bajo gong sinfónico o bajo cuenco grande hace que el sonido se expanda en espiral, envolviendo 360°, muchos sienten vórtice. Ideal en centro de mandala sonoro, para meditaciones de renacimiento, para sellar intenciones y para potenciar cualquier otro cristal. No necesita limpieza, es tiempo. Creencia ancestral de evolución infinita, no fósil médico. Honrar con respeto.`,
-    foto: "/piedras/amonite-fosil.jpg",
+    foto: "/piedras/amonite-fosil.png",
   },
 ];
