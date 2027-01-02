@@ -79,12 +79,16 @@ export async function leerJsonServidor(rutaRepo: string): Promise<{ datos: unkno
   return { datos: JSON.parse(texto), sha: data.sha as string };
 }
 
-/** 409 = "sha desactualizado": alguien más (otra pestaña, o un commit
- *  nuestro directo al repo) cambió el archivo después de que el panel lo
- *  cargó. En vez de perder la edición de la persona con un error feo,
- *  se vuelve a pedir el sha actual y se reintenta con el mismo contenido. */
+/** 409 = alguien más escribió en la rama justo en el medio: otra pestaña,
+ *  un commit nuestro directo al repo, o (para fotos) otra subida que
+ *  terminó de commitear una fracción de segundo antes. En vez de mostrar
+ *  error y perder lo que la persona estaba por guardar, se reintenta. */
 function esConflictoDeSha(err: unknown): boolean {
   return err instanceof Error && err.message.startsWith("GitHub respondió 409");
+}
+
+function esperar(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 export async function guardarJsonServidor(
@@ -106,6 +110,7 @@ export async function guardarJsonServidor(
       return res.content.sha as string;
     } catch (err) {
       if (!esConflictoDeSha(err) || intento === 2) throw err;
+      await esperar(300 * (intento + 1));
       const actual = await llamarGitHub(`/contents/${rutaRepo}?ref=${RAMA}`);
       shaActual = actual.sha as string;
     }
@@ -119,11 +124,18 @@ export async function subirImagenServidor(nombreOriginal: string, base64: string
   const nombreArchivo = `${Date.now()}-${nombreSeguro}`;
   const rutaRepo = `public/uploads/${nombreArchivo}`;
 
-  await llamarGitHub(`/contents/${rutaRepo}`, {
-    method: "PUT",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ message: mensaje, content: base64, branch: RAMA }),
-  });
-
-  return `/uploads/${nombreArchivo}`;
+  for (let intento = 0; intento < 4; intento++) {
+    try {
+      await llamarGitHub(`/contents/${rutaRepo}`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: mensaje, content: base64, branch: RAMA }),
+      });
+      return `/uploads/${nombreArchivo}`;
+    } catch (err) {
+      if (!esConflictoDeSha(err) || intento === 3) throw err;
+      await esperar(400 * (intento + 1));
+    }
+  }
+  throw new Error("No se pudo subir la foto después de varios intentos.");
 }
