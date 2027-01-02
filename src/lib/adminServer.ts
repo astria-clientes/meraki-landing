@@ -79,6 +79,14 @@ export async function leerJsonServidor(rutaRepo: string): Promise<{ datos: unkno
   return { datos: JSON.parse(texto), sha: data.sha as string };
 }
 
+/** 409 = "sha desactualizado": alguien más (otra pestaña, o un commit
+ *  nuestro directo al repo) cambió el archivo después de que el panel lo
+ *  cargó. En vez de perder la edición de la persona con un error feo,
+ *  se vuelve a pedir el sha actual y se reintenta con el mismo contenido. */
+function esConflictoDeSha(err: unknown): boolean {
+  return err instanceof Error && err.message.startsWith("GitHub respondió 409");
+}
+
 export async function guardarJsonServidor(
   rutaRepo: string,
   datos: unknown,
@@ -86,12 +94,23 @@ export async function guardarJsonServidor(
   mensaje: string
 ): Promise<string> {
   const contenido = Buffer.from(JSON.stringify(datos, null, 2) + "\n", "utf8").toString("base64");
-  const res = await llamarGitHub(`/contents/${rutaRepo}`, {
-    method: "PUT",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ message: mensaje, content: contenido, sha, branch: RAMA }),
-  });
-  return res.content.sha as string;
+  let shaActual = sha;
+
+  for (let intento = 0; intento < 3; intento++) {
+    try {
+      const res = await llamarGitHub(`/contents/${rutaRepo}`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: mensaje, content: contenido, sha: shaActual, branch: RAMA }),
+      });
+      return res.content.sha as string;
+    } catch (err) {
+      if (!esConflictoDeSha(err) || intento === 2) throw err;
+      const actual = await llamarGitHub(`/contents/${rutaRepo}?ref=${RAMA}`);
+      shaActual = actual.sha as string;
+    }
+  }
+  throw new Error("No se pudo guardar después de varios intentos.");
 }
 
 /** Sube una imagen ya codificada en base64 a /public/uploads y devuelve la ruta pública. */
