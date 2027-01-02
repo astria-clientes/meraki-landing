@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { subirImagen } from "@/lib/github";
 
 /* ==========================================================================
@@ -130,6 +130,14 @@ export function ListaObjetos<T>({
   titulo: (item: T, i: number) => string;
   children: (item: T, actualizar: (cambios: Partial<T>) => void, i: number) => React.ReactNode;
 }) {
+  // Si dos ítems suben algo en paralelo (ej. dos fotos casi al mismo tiempo),
+  // cada callback de "actualizar" no puede quedarse con el "value" de cuando
+  // se armó el render: para cuando el primero responde, ya puede haber un
+  // "value" más nuevo (con el segundo cambio adentro), y si lo pisa con el
+  // viejo, se pierde esa actualización. Por eso se lee siempre el más actual.
+  const valorActual = useRef(value);
+  valorActual.current = value;
+
   return (
     <div className="space-y-4">
       {value.map((item, i) => (
@@ -138,30 +146,30 @@ export function ListaObjetos<T>({
             <p className="text-sm font-semibold text-tinta/70">{titulo(item, i) || `Ítem ${i + 1}`}</p>
             <div className="flex gap-1">
               {i > 0 && (
-                <BotonIcono title="Subir" onClick={() => onChange(mover(value, i, i - 1))}>
+                <BotonIcono title="Subir" onClick={() => onChange(mover(valorActual.current, i, i - 1))}>
                   ↑
                 </BotonIcono>
               )}
               {i < value.length - 1 && (
-                <BotonIcono title="Bajar" onClick={() => onChange(mover(value, i, i + 1))}>
+                <BotonIcono title="Bajar" onClick={() => onChange(mover(valorActual.current, i, i + 1))}>
                   ↓
                 </BotonIcono>
               )}
-              <BotonIcono title="Borrar" onClick={() => onChange(value.filter((_, j) => j !== i))}>
+              <BotonIcono title="Borrar" onClick={() => onChange(valorActual.current.filter((_, j) => j !== i))}>
                 ✕
               </BotonIcono>
             </div>
           </div>
           <div className="space-y-3">
             {children(item, (cambios) => {
-              const copia = [...value];
+              const copia = [...valorActual.current];
               copia[i] = { ...copia[i], ...cambios };
               onChange(copia);
             }, i)}
           </div>
         </div>
       ))}
-      <BotonChico onClick={() => onChange([...value, nuevo()])}>+ Agregar</BotonChico>
+      <BotonChico onClick={() => onChange([...valorActual.current, nuevo()])}>+ Agregar</BotonChico>
     </div>
   );
 }
@@ -204,7 +212,7 @@ export function CampoImagen({
     <div className="space-y-2">
       {value && (
         <div className="relative h-32 w-full overflow-hidden rounded-lg bg-tinta/5">
-          <Image src={value} alt="Vista previa" fill sizes="300px" className="object-cover" />
+          <Image src={value} alt="Vista previa" fill sizes="(min-width: 640px) 576px, 100vw" className="object-cover" />
         </div>
       )}
       <div className="flex flex-wrap items-center gap-2">
