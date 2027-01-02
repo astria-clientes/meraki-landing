@@ -15,61 +15,6 @@
   ],
   "productos": [
     {
-      "id": "dije-amatista",
-      "nombre": "Dije punta de amatista",
-      "categoria": "dijes",
-      "piedra": "Amatista",
-      "imagenes": []
-    },
-    {
-      "id": "dije-cuarzo-rosa",
-      "nombre": "Dije corazón de cuarzo rosa",
-      "categoria": "dijes",
-      "piedra": "Cuarzo rosa",
-      "imagenes": []
-    },
-    {
-      "id": "dije-cuarzo-cristal",
-      "nombre": "Dije de cuarzo cristal",
-      "categoria": "dijes",
-      "piedra": "Cuarzo cristal",
-      "imagenes": []
-    },
-    {
-      "id": "collar-ojo-tigre",
-      "nombre": "Collar de ojo de tigre",
-      "categoria": "collares",
-      "piedra": "Ojo de tigre",
-      "imagenes": []
-    },
-    {
-      "id": "collar-turmalina",
-      "nombre": "Collar de turmalina negra",
-      "categoria": "collares",
-      "piedra": "Turmalina negra",
-      "imagenes": []
-    },
-    {
-      "id": "collar-mix",
-      "nombre": "Collar mix de piedras",
-      "categoria": "collares",
-      "imagenes": []
-    },
-    {
-      "id": "pulsera-amatista",
-      "nombre": "Pulsera de amatista",
-      "categoria": "accesorios",
-      "piedra": "Amatista",
-      "imagenes": []
-    },
-    {
-      "id": "pulsera-ojo-tigre",
-      "nombre": "Pulsera de ojo de tigre",
-      "categoria": "accesorios",
-      "piedra": "Ojo de tigre",
-      "imagenes": []
-    },
-    {
       "id": "Dije-Ojodetigre",
       "nombre": "León tallado en ojo de tigre",
       "categoria": "dijes",
