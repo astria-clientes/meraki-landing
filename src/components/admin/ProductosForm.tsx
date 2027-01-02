@@ -18,6 +18,28 @@ type Producto = {
 };
 type Productos = { categorias: CategoriaItem[]; productos: Producto[] };
 
+function normalizar(s: string): string {
+  return s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+/** Id interno automático: categoría + nombre de la pieza, sin espacios ni acentos.
+ *  Si ya existe otro producto con el mismo id, le agrega -2, -3, etc. */
+function generarId(categoria: string, nombre: string, productos: Producto[], indiceActual: number): string {
+  const base = [normalizar(categoria), normalizar(nombre)].filter(Boolean).join("-") || "pieza";
+  let id = base;
+  let sufijo = 2;
+  while (productos.some((p, i) => i !== indiceActual && p.id === id)) {
+    id = `${base}-${sufijo}`;
+    sufijo += 1;
+  }
+  return id;
+}
+
 function CampoImagenes({ value, onChange }: { value: string[]; onChange: (v: string[]) => void }) {
   // Estado local con los espacios vacíos (src: null) que se van agregando con
   // "+ Agregar" antes de subir la foto: si se propagaran filtrados al padre
@@ -68,7 +90,11 @@ export default function ProductosForm() {
       {(d, set) => {
         const actualizarProducto = (i: number, cambios: Partial<Producto>) => {
           const copia = [...d.productos];
-          copia[i] = { ...copia[i], ...cambios };
+          const actualizado = { ...copia[i], ...cambios };
+          if (cambios.nombre !== undefined || cambios.categoria !== undefined) {
+            actualizado.id = generarId(actualizado.categoria, actualizado.nombre, copia, i);
+          }
+          copia[i] = actualizado;
           set({ ...d, productos: copia });
         };
 
@@ -111,8 +137,8 @@ export default function ProductosForm() {
               >
                 <Parrafo value={producto.detalle ?? ""} onChange={(v) => actualizarProducto(editando!, { detalle: v })} />
               </Campo>
-              <Campo label="Id interno" ayuda="Solo se usa internamente, no se ve en la página. Sin espacios.">
-                <Texto value={producto.id} onChange={(v) => actualizarProducto(editando!, { id: v })} />
+              <Campo label="Id interno" ayuda="Se genera solo a partir de la categoría y el nombre. Solo se usa internamente, no se ve en la página.">
+                <p className="rounded-lg border border-tinta/10 bg-tinta/5 px-3 py-2 text-sm text-tinta/50">{producto.id}</p>
               </Campo>
             </VistaEdicion>
           );
@@ -126,7 +152,8 @@ export default function ProductosForm() {
               items={d.productos}
               etiquetaNuevo="+ Nueva pieza"
               onNuevo={() => {
-                const nuevo: Producto = { id: "", nombre: "", categoria: "dijes", piedra: "", detalle: "", imagenes: [] };
+                const id = generarId("dijes", "", d.productos, d.productos.length);
+                const nuevo: Producto = { id, nombre: "", categoria: "dijes", piedra: "", detalle: "", imagenes: [] };
                 set({ ...d, productos: [...d.productos, nuevo] });
                 setEditando(d.productos.length);
               }}
