@@ -19,11 +19,19 @@ type Producto = {
 type Productos = { categorias: CategoriaItem[]; productos: Producto[] };
 
 function CampoImagenes({ value, onChange }: { value: string[]; onChange: (v: string[]) => void }) {
-  const items = value.map((src) => ({ src }));
+  // Estado local con los espacios vacíos (src: null) que se van agregando con
+  // "+ Agregar" antes de subir la foto: si se propagaran filtrados al padre
+  // (como se hacía antes), el espacio recién creado desaparecía al toque.
+  const [slots, setSlots] = useState<(string | null)[]>(() => value);
+  const items = slots.map((src) => ({ src }));
   return (
     <ListaObjetos<{ src: string | null }>
       value={items}
-      onChange={(v) => onChange(v.map((it) => it.src).filter((s): s is string => !!s))}
+      onChange={(v) => {
+        const nuevos = v.map((it) => it.src);
+        setSlots(nuevos);
+        onChange(nuevos.filter((s): s is string => !!s));
+      }}
       nuevo={() => ({ src: null })}
       titulo={(_, i) => `Foto ${i + 1}`}
     >
