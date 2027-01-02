@@ -60,6 +60,10 @@ export function rutaContenidoValida(ruta: string): boolean {
 async function llamarGitHub(path: string, init?: RequestInit) {
   const res = await fetch(`https://api.github.com/repos/${REPO}${path}`, {
     ...init,
+    // Sin esto, Next.js puede servir una respuesta vieja de GitHub desde su
+    // caché de fetch al recargar el panel (por ej. un Borrar que sí se
+    // guardó, pero al recargar se veía la lista de antes).
+    cache: "no-store",
     headers: {
       Authorization: `Bearer ${tokenGitHub()}`,
       Accept: "application/vnd.github+json",
