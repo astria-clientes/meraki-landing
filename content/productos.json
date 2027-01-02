@@ -78,6 +78,16 @@
         "/uploads/1798428185369-ojos-de-tigress.jpeg",
         "/uploads/1798428160755-ojo-de-tigre.jpeg"
       ]
+    },
+    {
+      "id": "dijes-corazones-variados",
+      "nombre": "CORAZONES VARIADOS",
+      "categoria": "dijes",
+      "piedra": "",
+      "detalle": "",
+      "imagenes": [
+        "/uploads/1798897121917-corazones-variados-2.jpeg"
+      ]
     }
   ]
 }
